@@ -1,0 +1,3518 @@
+[
+  {
+    "id": 1,
+    "question": "Kiểm thử hộp đen:",
+    "image": null,
+    "options": [
+      "Người kiểm thử phải viết mã nguồn để kiểm thử",
+      "Là kiểm thử dựa trên mã nguồn",
+      "Tập trung vào chức năng của hệ thống",
+      "Là kiểm thử cấu trúc"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 2,
+    "question": "Trong kiểm thử đơn vị, công cụ “static code (path) analyzer” được sử dụng để làm gì?",
+    "image": null,
+    "options": [
+      "Xác định đường đi để kiểm thử dựa trên cấu trúc của mã",
+      "Đọc mã nguồn và tự động sinh ra các mô tả",
+      "Phân tích lưu lượng truy cập và xác định các vấn đề khu vực",
+      "Cả ba đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 3,
+    "question": "Chỉ ra khái niệm tương ứng với việc kiểm thử ở mức độ thấp nhất (các phương thức, hàm, lớp trong mã nguồn) nhằm đảm bảo các thành phần trên hoạt động đúng như yêu cầu. Việc kiểm tra ở mức độ này thường do chính các Lập trình viên thực hiện trong quá trình mã hóa.",
+    "image": null,
+    "options": [
+      "Kiểm thử tích hợp",
+      "Kiểm thử hệ thống",
+      "Kiểm thử đơn vị",
+      "Kiểm thử chấp nhận"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 4,
+    "question": "Ba chiến lược kiểm thử thông dụng nhất là",
+    "image": null,
+    "options": [
+      "Kiểm thử đơn vị, kiểm thử hộp xám, kiểm thử hộp đen",
+      "Kiểm thử đơn vị, kiểm thử tích hợp, kiểm thử hộp trắng",
+      "Kiểm thử đơn vị, kiểm thử tích hợp, kiểm thử cường độ",
+      "Kiểm thử hộp đen, kiểm thử hộp trắng, kiểm thử hộp xám"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 5,
+    "question": "Có mấy mức (cấp độ) kiểm thử phần mềm",
+    "image": null,
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 6,
+    "question": "Các trạng thái chương trình cơ bản của kiểm thử luồng điểu khiển là:",
+    "image": null,
+    "options": [
+      "Defined và undefined",
+      "Undefined and referenced",
+      "Assignment and condition",
+      "Defined and defined again"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 7,
+    "question": "Đường đi trong kiểm thử luồng điều khiển là:",
+    "image": null,
+    "options": [
+      "Là một chuỗi tất cả các trạng thái có trong luồng điều khiển",
+      "Là một chuỗi các trạng thái từ trạng thái bắt đầu đến trạng thái kết thúc",
+      "Là một chuỗi tất cả các cạnh trong biểu đồ luồng điều khiển",
+      "Là một chuỗi các cạnh từ trạng thái bắt đầu đến trạng thái kết thúc"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 8,
+    "question": "Đâu không phải là toán tử trong phần điều kiện của biểu đồ luồng điều khiển:",
+    "image": null,
+    "options": [
+      "Toán tử quan hệ",
+      "Toán tử gán",
+      "Toán tử logic",
+      "Toán tử tính toán"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 9,
+    "question": "Loại kiểm thử nào dưới đây là kiểm thử chức năng?",
+    "image": null,
+    "options": [
+      "Kiểm thử từng cặp (pairwise testing)",
+      "Kiểm thử độ ổn định (Stability testing)",
+      "Kiểm thử tính dễ sử dụng (Usability testing)",
+      "Kiểm thử tính bảo mật (Security testing)"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 10,
+    "question": "Kiểm thử luồng điều khiển là một dạng của:",
+    "image": null,
+    "options": [
+      "Kiểm thử hiệu năng",
+      "Kiểm thử tải",
+      "Kiểm thử cấu trúc",
+      "Kiểm thử tài liệu"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 11,
+    "question": "Ai sẽ là người thực hiện kiểm thử luồng điều khiển:",
+    "image": null,
+    "options": [
+      "Kiểm thử viên",
+      "Lập trình viên",
+      "Người thiết kế hệ thống",
+      "Cả A, B, C đều sai"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 12,
+    "question": "Câu nào sau đây là sai?",
+    "image": null,
+    "options": [
+      "Một vector đầu vào là tập tất cả các dữ liệu đã có giá trị đầu vào trước khi được đọc vào chương trình.",
+      "Vector đầu vào có thể chứa biến toàn cục và biến cục bộ",
+      "Một path predicate có thể chứa biến cục bộ",
+      "Một vài đường đi trong chương trình có thể không khả thi"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 13,
+    "question": "Có mấy chuẩn chọn đường đi thường dùng?",
+    "image": null,
+    "options": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 14,
+    "question": "Cái nào không thuộc kiểm thử hộp trắng?",
+    "image": null,
+    "options": [
+      "Kiểm thử luồng điều khiển",
+      "Kiểm thử luồng dữ liệu",
+      "Kiểm thử đường đi",
+      "Kiểm thử trạng thái chuyển tiếp"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 15,
+    "question": "Câu nào đúng trong kỹ thuật kiểm thử hộp trắng?",
+    "image": null,
+    "options": [
+      "Kiểm thử luồng dữ liệu (data flow testing)",
+      "Kiểm thử dựa trên phân hoạch tương đương (equivalence class partitioning)",
+      "Phân tích giá trị bao (boundary value analysis)",
+      "Kiểm thử ca sử dụng (Use case testing)"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 16,
+    "question": "Mục đích của kỹ thuật thiết kế kiểm thử?",
+    "image": null,
+    "options": [
+      "Chỉ xác định các điều kiện kiểm thử, không xác định các ca kiểm thử",
+      "Không xác định các điều kiện kiểm thử, chỉ xác định các ca kiểm thử",
+      "Xác định các điều kiện kiểm thử và xác định các ca kiểm thử.",
+      "Xác định các điều kiện kiểm thử hoặc xác định các ca kiểm thử."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 17,
+    "question": "Điều kiện kiểm thử được bắt nguồn từ?",
+    "image": null,
+    "options": [
+      "Tài liệu đặc tả",
+      "Các ca kiểm thử",
+      "Dữ liệu kiểm thử",
+      "Thiết kế kiểm thử"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 18,
+    "question": "Loại nào dưới đây không phải là kiểm thử chức năng?",
+    "image": null,
+    "options": [
+      "Kiểm thử ngẫu nhiên(Random Testing)",
+      "Usability testing",
+      "Kiểm thử bộ phận (Unit Testing)",
+      "Cả B và C"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 19,
+    "question": "Test Case Design Yield (TCDY) là gì?",
+    "image": null,
+    "options": [
+      "Là số liệu thường được sử dụng (A metric commonly used) trong công nghiệm để đo Test case design effectiveness",
+      "Là một mô hình thiết kế Test case",
+      "Là một nguyên tắc thiết kế một hệ thống Test Case",
+      "Là một hằng số được sử dụng để thiết kết Test Case trong công nghiệp"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 20,
+    "question": "Điều quan trọng nhất trong thiết kế kiểm thử sớm là?",
+    "image": null,
+    "options": [
+      "Làm cho sự chuẩn bị kiểm thử dễ dàng hơn.",
+      "Các phương tiện kiểm thử thì không yêu cầu",
+      "Có thể ngăn chặn nhân lỗi.",
+      "Sẽ tìm thấy tất cả các lỗi."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 21,
+    "question": "Trong data flow graph các lệnh điều kiện được biểu diễn như thế nào?",
+    "image": null,
+    "options": [
+      "Trong hình thoi",
+      "Trong hình chữ nhật",
+      "Trên các cạnh",
+      "Không được biểu diễn"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 22,
+    "question": "Kiểm thử luồng dữ liệu là?",
+    "image": null,
+    "options": [
+      "Kiểm thử tĩnh",
+      "Kiểm thử động",
+      "Kiểm thử hộp đen",
+      "Có thể thực hiện cả kiểm thử tĩnh và kiểm thử động"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 23,
+    "question": "Đâu là một mô hình đánh giá đặc tính chất lượng (Quality Characteristics) phần mềm?",
+    "image": null,
+    "options": [
+      "ISO 9125",
+      "ISO 9126",
+      "ISO 9127",
+      "ISO 9128"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 24,
+    "question": "Câu nào sau đây khi nói về ý tưởng chính của value -based view là không đúng?",
+    "image": null,
+    "options": [
+      "Cân nhắc có bao nhiêu khách hàng muốn trả tiền để đạt mức chất lượng như vậy.",
+      "Chất lượng là vô nghĩa nếu sản phẩm không có giá trị về kinh tế.",
+      "Bỏ ra bao nhiêu chi phí cũng được, miễn là phần mềm phải đạt chất lượng tốt nhất.",
+      "Cân bằng giữa chi phí và chất lượng."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 25,
+    "question": "Mệnh đề nào sau đây không đúng khi nói về lý do phải đo lường chất lượng phần mềm?",
+    "image": null,
+    "options": [
+      "Đo lường cho phép chúng ta thiết lập các đường cơ sở cho chất lượng.",
+      "Đo lường chất lượng giúp giảm chi phí làm phần mềm.",
+      "Đo lường là chìa khóa để cải tiến quy trình.",
+      "Nhu cầu cải tiến có thể được điều tra sau khi thực hiện phép đo."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 26,
+    "question": "Biểu đồ Gantt dùng để làm gì?",
+    "image": null,
+    "options": [
+      "Biểu thị lịch trình dự án",
+      "Biểu thị sơ đồ test",
+      "Biểu thị quá trình thực hiện test theo thời gian",
+      "Biểu thị sự dao động của chất lượng phần mềm theo thời gian"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 27,
+    "question": "Lợi ích của kiểm thử tự động:",
+    "image": null,
+    "options": [
+      "Kiểm tra năng suất của kĩ sư, tăng hiệu quả kiểm tra, Giảm thời gian kiểm thử",
+      "Bao phủ của kiểm thử hồi quy, Nhất quán trong kiểm thử",
+      "Khả năng sử dụng các trương hợp kiểm thử, giảm chi phí kiểm thử",
+      "Cả 3 ý trên"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 28,
+    "question": "Thử nghiệm Beta được thực hiện bởi các …. trước khi phát hành chính thức sản phẩm.",
+    "image": null,
+    "options": [
+      "Thành viên nhóm dự án phần mềm",
+      "Các chuyên gia",
+      "Các khách hàng tiềm năng",
+      "Các tester"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 29,
+    "question": "Mục đích của kiểm thử beta:",
+    "image": null,
+    "options": [
+      "Tìm ra sai sót và loại bỏ chúng",
+      "Tìm ra nguyên nhân gốc rễ của sai sót để loại bỏ những sai sót mang tính hệ thống",
+      "Nhận những phản hồi của người dùng về tính khả dụng trước khi được tung ra thị trường",
+      "Nhận những phản hồi của người dùng về tính khả dụng sau khi được tung ra thị trường"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 30,
+    "question": "Thông tin liên quan đến tính ổn định quan sát được của một hệ thống?",
+    "image": null,
+    "options": [
+      "Thời gian vận hành",
+      "Số lần hệ thống bị crash quan sát được bởi các nhóm khác nhau (developers, ST, SIT..)",
+      "Mô tả triệu chứng của lỗi cái mà khiến hệ thống crash",
+      "Cả 3 đáp án trên"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 31,
+    "question": "Đội duy trì (sustaining team), bao gồm cả developers và testers, có các nhiệm vụ chính không bao gồm nhiệm vụ nào sau đây",
+    "image": null,
+    "options": [
+      "Tương tác với khách hàng để hiểu rõ môi trường thực",
+      "Tham gia vào quá trình duyệt lại code",
+      "Phát triển test cases mới khi nguồn gốc của một lỗi được tìm ra",
+      "Hướng dẫn khách hàng sử dụng chương trình"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 32,
+    "question": "Đặc điểm nào không phải thuộc kiểm thử chấp nhận?",
+    "image": null,
+    "options": [
+      "Sử dụng các công cụ test tự động",
+      "Thực hiện bởi người sử dụng",
+      "Kiểm thử theo các kịch bản kiểm thử chấp nhận",
+      "Tích hợp hệ thống với tài liệu người sử dụng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 33,
+    "question": "Kiểm thử chấp nhận nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Kiểm thử trên một module riêng lẻ hoặc một bộ mã nguồn",
+      "Thực hiện sau khi thay đổi để đảm bảo không có thay đổi nào xảy ra",
+      "Kiểm thử để chắc chắn rằng hệ thống tuân theo đúng yêu cầu của người dùng",
+      "Người sử dụng kiểm thử ứng dụng trong môi trường phát triển"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 34,
+    "question": "Kiểm thử chấp nhận của người sử dụng?",
+    "image": null,
+    "options": [
+      "Tương tự alpha testing",
+      "Tương tự beta testing",
+      "Kết hợp cả alpha và beta testing",
+      "Không phải cái nào"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 35,
+    "question": "Thế nào kiểm thử chấp nhận của người sử dụng (UAT)?",
+    "image": null,
+    "options": [
+      "Thực hiện dưới sự phát triển tổ chức của nhà cung cấp, không quan tâm tới kết quả của người sử dụng",
+      "Thực hiện dưới sự phát triển tổ chức của nhà cung cấp, nhưng vẫn quan tâm tới kết quả của người sử dụng",
+      "Thực hiện bởi người sử dụng",
+      "Thực hiện bởi người sử dụng, đảm bảo hệ thống thỏa mãn các kịch bản theo yêu cầu của người dùng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 36,
+    "question": "Đặc điểm nào sau đây không phải của kiểm thử chấp nhận người dùng?",
+    "image": null,
+    "options": [
+      "Sử dụng các công cụ thực thi kiểm thử một cách tự động.",
+      "Quá trình kiểm thử được tiến hành bởi những người dùng.",
+      "Quá trình kiểm thử dựa trên các tiêu chuẩn kiểm thử chấp nhận.",
+      "Hệ thống được tích hợp với tài liệu người dùng."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 37,
+    "question": "ACC là viết tắt của?",
+    "image": null,
+    "options": [
+      "acceptance criteria count",
+      "acceptance criteria change",
+      "acceptable criteria capability",
+      "acceptance criteria control"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 38,
+    "question": "Vai trò của nhà phát triển và khách hàng trong kiểm thử chấp nhận.",
+    "image": null,
+    "options": [
+      "Nhà phát triển hướng dẫn khách hàng sử dụng hệ thống.",
+      "Nhà phát triển và khách hàng phối hợp sửa chữa bất kỳ vấn đề nào được phát hiện trong quá trình thử nghiệm.",
+      "Nhà phát triển và khách hàng giải quyết các vấn đề phát sinh dựa trên sự khác biệt về tiêu chí chấp nhận.",
+      "Cả 3 đáp án trên."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 39,
+    "question": "Phân tích luồng dữ liệu nghiên cứu về:",
+    "image": null,
+    "options": [
+      "Các “nút cổ chai” trong giao tiếp của một chương trình",
+      "Tỉ lệ thay đổi giá trị dữ liệu khi chương trình thực thi",
+      "Sử dụng dữ liệu trên các đường đi thông qua code",
+      "Độ phức tạp bản chất của code"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 40,
+    "question": "Loại nào sau đây là kiểm thử phi chức năng:",
+    "image": null,
+    "options": [
+      "Kiểm thử tính khả dụng",
+      "Bao phủ lệnh",
+      "Kiểm thử luồng dữ liệu",
+      "Đồ thị nhân – quả"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 41,
+    "question": "Trong các tiêu chí kiểm thử luồng dữ liêu dưới đây, tiêu chí nào chứa hai tiêu chí còn lại",
+    "image": null,
+    "options": [
+      "All -uses.",
+      "All - c -uses.",
+      "All - p -uses.",
+      "Cả 3 ý trên đều sai."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 42,
+    "question": "Một phân vùng tương đương (còn gọi là một lớp tương đương là gì)?",
+    "image": null,
+    "options": [
+      "Một tập hợp các trường hợp thử nghiệm cho các lớp thử nghiệm các đối tượng",
+      "Một loạt các đầu vào hoặc đầu ra của các giá trị vậy mà chỉ có một giá trị trong phạm vi sẽ trở thành trường hợp thử nghiệm",
+      "Một loạt các đầu vào hoặc đầu ra của các giá trị và mỗi giá trị trong phạm vi sẽ trở thành trường hợp thử nghiệm",
+      "Một đầu vào hoặc đầu ra phạm vi của các giá trị như vậy mà tất cả các giá trị thứ mười trong phạm vi sẽ trở thành một trường hợp thử nghiệm."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 43,
+    "question": "Loại kiểm thử nào dưới đây là kiểm thử chức năng",
+    "image": null,
+    "options": [
+      "Phân tích giá trị biên (Boundary value analysis)",
+      "Kiểm thử tính dễ sử dụng (Usability testing)",
+      "Kiểm thử hiệu năng (Performance testing)",
+      "Kiểm thử tính bảo mật (Security testing)"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 44,
+    "question": "Kiểm thử giá trị biên là:",
+    "image": null,
+    "options": [
+      "Cũng là kiểm thử phân vùng tương đương.",
+      "Kiểm thử các điều kiện biên trên, dưới và tại biên của lớp các đầu ra, đầu vào tương đương.",
+      "Tổ hợp các tình huống đầu vào",
+      "Được sử dụng trong kiểm thử hộp trắng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 45,
+    "question": "Kiểm thử hệ thống nên nghiên cứu về:",
+    "image": null,
+    "options": [
+      "Yêu cầu phi chức năng.",
+      "Yêu cầu chức năng.",
+      "Yêu cầu phi chức năng và yêu cầu chức năng.",
+      "Yêu cầu phi chức năng hoặc yêu cầu chức năng."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 46,
+    "question": "Trong kiểm thử hệ thống:",
+    "image": null,
+    "options": [
+      "Cả yêu cầu chức năng và phi chức năng đều được kiểm thử.",
+      "Chỉ có yêu cầu chức năng được kiểm thử, còn yêu cầu phi chức năng là xem lại.",
+      "Chỉ có yêu cầu phi chức năng được kiểm thử, còn yêu cầu chức năng là xem lại.",
+      "Chỉ có các chức năng được ghi rõ trong tài liệu đặc tả mới được kiểm thử."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 47,
+    "question": "Các kĩ thuật nào dưới đây sử dụng kiểm thử hộp đen:",
+    "image": null,
+    "options": [
+      "State transition testing, code testing, agile testing.",
+      "Equivalence partitioning, state transition testing, decision table testing.",
+      "System testing, acceptance testing, equivalence partitioning.",
+      "System integration testing, system testing, decision table testing."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 48,
+    "question": "Kiểm thử phi chức năng hệ thống là?",
+    "image": null,
+    "options": [
+      "Kiểm thử tất cả mọi nơi trong hệ thống mà không có chức năng chính xác.",
+      "Kiểm thử chất lượng các thuộc tính của hệ thống bao gồm việc thực hiện và có dùng được hay không.",
+      "Kiểm thử chức năng cho hệ thống là chỉ kiểm thử theo yêu cầu của phần mềm cho chức năng đó.",
+      "Kiểm thử các chức năng không nên có."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 49,
+    "question": "Lỗi giao diện nào thường được cân nhắc nhất sau đây:",
+    "image": null,
+    "options": [
+      "Cho hai component trao đổi dữ liệu, một component sử dụng đơn vị mét, một component sử dụng đơn vị inch.",
+      "Hệ thống phức tạp do cấu trúc đầu vào thiết bị đầu cuối quá phức tạp.",
+      "Các thông điệp lỗi đầu vào cho người sử dụng gây hiểu lầm và không hữu ích cho việc hiểu nguyên nhân gây ra lỗi đầu vào.",
+      "Tải cao dẫn đến hệ thống không thể cung cấp đủ các công mở cho việc kết nối tới các yêu cầu người dùng."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 50,
+    "question": "Thành phần nào sau đây được sử dụng nếu bộ phận được test cần gọi hoặc lấy tham số từ một phần chương trình khác",
+    "image": null,
+    "options": [
+      "Test driver",
+      "Stub",
+      "Stubbon",
+      "Mutant"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 51,
+    "question": "Khác nhau giữa driver và stub",
+    "image": null,
+    "options": [
+      "Driver được dùng trong chiến lược Top-Down, Stub được dùng trong chiến lược Bottom-Up.",
+      "Driver được dùng trong chiến lược Bottom-Up, Stub được dùng trong chiến lược Top-Down.",
+      "Stub gọi tới hàm cần test và Driver được tham chiếu bởi hàm cần test",
+      "Tất cả đều sai"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 52,
+    "question": "Trong các loại sau, loại nào không phải là review",
+    "image": null,
+    "options": [
+      "Inspector",
+      "Equivalence partitioning",
+      "Walkthrough",
+      "Technical review"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 53,
+    "question": "Trong kiểm thử tích hợp, người ta thường sử dụng khái niệm nào sau đây để mô phỏng việc test",
+    "image": null,
+    "options": [
+      "Test driver",
+      "Code review",
+      "Stub",
+      "Stub và Test driver"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 54,
+    "question": "Theo bạn phương pháp nào sau đây không phải là phương pháp kiểm thử hộp đen",
+    "image": null,
+    "options": [
+      "Phân lớp tương đương",
+      "Phân tích giá trị biên",
+      "Phương pháp gán lỗi",
+      "Bảng quyết định"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 55,
+    "question": "Theo bạn phương pháp nào sau đây nằm trong chiến lược kiểm thử hộp trắng",
+    "image": null,
+    "options": [
+      "Kiểm thử lớp tương đương",
+      "Kiểm thử giá trị biên",
+      "Kiểm thử lát cắt chương trình",
+      "Kiểm thử bảng quyết định"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 56,
+    "question": "Nêu các cấp độ kiểm thử phần mềm",
+    "image": null,
+    "options": [
+      "Kiểm thử đơn vị, Kiểm thử tích hợp, Kiểm thử hệ thống và Kiểm thử chấp nhận sản phẩm.",
+      "Kiểm thử đơn vị, Kiểm thử tích hợp, Kiểm thử hệ thống",
+      "Kiểm thử tích hợp, Kiểm thử hệ thống",
+      "Kiểm thử đơn vị, Kiểm thử tích hợp"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 57,
+    "question": "Điều quan trọng khi làm việc với các mô hình phát triển phần mềm?",
+    "image": null,
+    "options": [
+      "Lựa chọn mô hình thác nước bởi vì nó là lần đầu tiên và đã được chứng minh mô hình tốt nhất.",
+      "Để thích ứng với các mô hình với bối cảnh của dự án và đặc điểm sản phẩm",
+      "Chỉ thay đổi tổ chức để phù hợp với mô hình và ngược lại không",
+      "Để bắt đầu với mô hình V và sau đó di chuyển hoặc lặp đi lặp lại hoặc gia tăng mô hình."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 58,
+    "question": "Kiểm thử chấp nhận được thực hiện bởi",
+    "image": null,
+    "options": [
+      "Người dùng cuối",
+      "Người lập trình",
+      "Người thiết kế hệ thống",
+      "Người phân tích yêu cầu"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 59,
+    "question": "Đồ thị chương trình có thể giúp gì trong quá trình kiểm thử phần mềm?",
+    "image": null,
+    "options": [
+      "Xác định các điểm chưa tối ưu trong mã nguồn.",
+      "Cải thiện giao diện người dùng của phần mềm.",
+      "Phân tích và đảm bảo tất cả các đường đi trong chương trình đều được kiểm tra.",
+      "Tự động hóa quá trình viết mã nguồn"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 60,
+    "question": "Để tạo một đồ thị chương trình từ mã nguồn, bước đầu tiên thường là gì?",
+    "image": null,
+    "options": [
+      "Phân tích cú pháp mã nguồn để xác định các lệnh và khối lệnh.",
+      "Tối ưu hóa mã nguồn để giảm độ phức tạp.",
+      "Viết lại mã nguồn bằng ngôn ngữ đồ họa.",
+      "Kiểm tra lỗi cú pháp trong mã nguồn."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 61,
+    "question": "Mệnh đề nào sai về kết quả mong đợi (expected output)",
+    "image": null,
+    "options": [
+      "Kết quả mong đợi được suy từ đặc tả, chứ không phải từ mã",
+      "Kết quả mong đợi nên được dự đoán trước khi chạy kiểm thử",
+      "Kết quả mong đợi có thể bao gồm ràng buộc thời gian đáp ứng",
+      "Kết quả mong đợi được xác định dựa trên hành vi phần mềm"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 62,
+    "question": "Kiểm thử luồng điều khiển thuộc chiến lược kiểm thử nào sau đây?",
+    "image": null,
+    "options": [
+      "Kiểm thử hộp đen",
+      "Kiểm thử hộp trắng",
+      "Kiểm thử hộp xám",
+      "Không có đáp án nào đúng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 63,
+    "question": "Trong những đáp án dưới đây đâu là tiêu chí trong việc chọn đường trong kiểm thử (path selection criteria)",
+    "image": null,
+    "options": [
+      "Bao phủ các câu lệnh",
+      "Bao phủ các điều kiện",
+      "Bao phủ các mệnh đề",
+      "Bao phủ các câu lệnh, bao phủ các điều kiện và bao phủ các mệnh đề"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 64,
+    "question": "Nếu một chương trình được kiểm thử và đạt được 100% độ bao phủ nhánh, tiêu chí bao phủ nào sau đây chắn chắc đạt được?",
+    "image": null,
+    "options": [
+      "100% lớp tương đương được bao phủ",
+      "100 điều kiện được bao phủ và 100% mệnh đề trong chương trình được bao phủ",
+      "100% mệnh đề được bao phủ",
+      "100% đa điều kiện được bao phủ"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 65,
+    "question": "Loại nào sau đây là một loại kiểm thử phi chức năng?",
+    "image": null,
+    "options": [
+      "Usability testing",
+      "Statement coverage",
+      "Data flow testing",
+      "Cause-effect graphing"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 66,
+    "question": "Loại nào sau đây là một loại kiểm thử phi chức năng?",
+    "image": null,
+    "options": [
+      "Functional testing",
+      "Statement coverage",
+      "Data flow testing",
+      "Stress testing"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 67,
+    "question": "Statement and branch coverage tuyệt đối nghĩa là:",
+    "image": null,
+    "options": [
+      "Mọi câu lệnh đã được kiểmtra",
+      "Mọi câu lệnh và mọi nhánh đã được kiểm tra",
+      "Mọi câu lệnh if đã được kiểm tra",
+      "Mọi cách kết hợp các giá trị của câu lệnh if đã được kiểm tra"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 68,
+    "question": "Branch coverage",
+    "image": null,
+    "options": [
+      "Là tên khác của bao phủ quyết định",
+      "Là tên khác của độ bao phủ tất cả các cạnh (all -edges coverage)",
+      "Là tên khác của độ bao phủ đường đi cơ bản",
+      "Là tên khác của bao phủ câu lệnh"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 69,
+    "question": "Kiểm thử giá trị biên có thể giúp phát hiện loại lỗi nào dưới đây?",
+    "image": null,
+    "options": [
+      "Lỗi logic trong mã nguồn.",
+      "Lỗi do xử lý các giá trị cực đại và cực tiểu không đúng cách.",
+      "Lỗi giao diện người dùng.",
+      "Lỗi về mặt thiết kế hệ thống."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 70,
+    "question": "Kiểm thử giá trị biên khác gì với kiểm thử lớp tương đương?",
+    "image": null,
+    "options": [
+      "Kiểm thử giá trị biên biên kiểm tra các giá trị biên, trong khi kiểm thử lớp tương đương kiểm tra các giá trị đại diện trong mỗi lớp.",
+      "Kiểm thử giá trị biên kiểm tra các giá trị trung bình, trong khi kiểm thử lớp tương đương kiểm tra các giá trị biên.",
+      "Kiểm thử giá trị biên chỉ kiểm tra một giá trị duy nhất, trong khi kiểm thử lớp tương đương kiểm tra tất cả các giá trị.",
+      "Kiểm thử giá trị biên kiểm tra hiệu suất, trong khi kiểm thử lớp tương đương kiểm tra tính đúng đắn."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 71,
+    "question": "Kiểm thử giá trị biên thường được sử dụng nhiều nhất cho loại kiểm thử nào?",
+    "image": null,
+    "options": [
+      "Kiểm thử tích hợp",
+      "Kiểm thử hệ thống",
+      "Kiểm thử đơn vị",
+      "Kiểm thử chấp nhận"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 72,
+    "question": "Kiểm thử giá trị biên (Boundary Value Testing) là gì?",
+    "image": null,
+    "options": [
+      "Kiểm thử tập trung vào các giá trị nằm trong khoảng giữa của dải giá trị.",
+      "Kiểm thử tập trung vào các giá trị nằm ở đầu và cuối của dải giá trị.",
+      "Kiểm thử tập trung vào các hàm không có tham số.",
+      "Kiểm thử tập trung vào việc tối ưu hóa mã nguồn."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 73,
+    "question": "Mục tiêu chính của kiểm thử lớp biên là gì?",
+    "image": null,
+    "options": [
+      "Phát hiện các lỗi xuất hiện khi chương trình xử lý các giá trị biên.",
+      "Phát hiện các lỗi trong giao diện người dùng.",
+      "Phát hiện các lỗi cú pháp trong mã nguồn.",
+      "Phát hiện các lỗi hiệu suất của chương trình."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 74,
+    "question": "Kiểm thử lớp tương đương (Equivalence class) là gì?",
+    "image": null,
+    "options": [
+      "Phương pháp kiểm thử tập trung vào các giá trị nằm ở đầu và cuối của dải giá trị.",
+      "Phương pháp kiểm thử chia các giá trị đầu vào thành các lớp tương đương để giảm số lượng ca kiểm thử.",
+      "Phương pháp kiểm thử tập trung vào các giá trị trung bình.",
+      "Phương pháp kiểm thử kiểm tra tất cả các giá trị có thể có."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 75,
+    "question": "Mục tiêu chính của kiểm thử lớp tương đương là gì?",
+    "image": null,
+    "options": [
+      "Giảm số lượng ca kiểm thử cần thiết bằng cách nhóm các giá trị đầu vào tương đương nhau.",
+      "Tăng độ phức tạp của quá trình kiểm thử.",
+      "Phát hiện các lỗi trong giao diện người dùng.",
+      "Kiểm tra hiệu suất của chương trình."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 76,
+    "question": "Lợi ích của kiểm thử lớp tương đương là gì?",
+    "image": null,
+    "options": [
+      "Tăng số lượng ca kiểm thử để bao phủ tất cả các trường hợp.",
+      "Giảm chi phí và thời gian kiểm thử bằng cách giới hạn số lượng ca kiểm thử cần thiết.",
+      "Đảm bảo rằng tất cả các chức năng của hệ thống đều được kiểm tra.",
+      "Đảm bảo rằng tất cả các lỗi logic trong mã nguồn đều được phát hiện."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 77,
+    "question": "Tại sao kiểm thử đường đi cơ bản (Basic Path Testing) lại quan trọng?",
+    "image": null,
+    "options": [
+      "Nó giúp phát hiện các lỗi ở giao diện người dùng.",
+      "Nó đảm bảo rằng tất cả các đường đi có thể có trong chương trình đều được kiểm tra, từ đó phát hiện các lỗi logic và cấu trúc.",
+      "Nó giúp tối ưu hóa hiệu suất của chương trình.",
+      "Nó đảm bảo rằng tất cả các giá trị biên được kiểm tra."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 78,
+    "question": "Kiểm thử đường đi cơ bản (Basic Path Testing) là gì?",
+    "image": null,
+    "options": [
+      "Một kỹ thuật kiểm thử tập trung vào các giá trị biên của dải giá trị.",
+      "Một kỹ thuật kiểm thử tập trung vào tất cả các đường đi có thể có trong một chương trình.",
+      "Một kỹ thuật kiểm thử tập trung vào các lớp tương đương của dữ liệu.",
+      "Một kỹ thuật kiểm thử tập trung vào các yếu tố giao diện người dùng."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 79,
+    "question": "Mục tiêu chính của kiểm thử đường đi cơ bản (Basic Path Testing) là gì?",
+    "image": null,
+    "options": [
+      "Đảm bảo rằng tất cả các giá trị biên được kiểm tra.",
+      "Đảm bảo rằng tất cả các đường đi có thể có trong chương trình đều được kiểm tra.",
+      "Đảm bảo rằng tất cả các chức năng của giao diện người dùng đều hoạt động đúng.",
+      "Đảm bảo rằng tất cả các lớp tương đương của dữ liệu đều được kiểm tra."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 80,
+    "question": "Khi sử dụng kiểm thử bảng quyết định, việc kiểm tra tất cả các tổ hợp điều kiện có thể:",
+    "image": null,
+    "options": [
+      "Giảm số lượng lỗi phát hiện được.",
+      "Tăng độ phức tạp của quá trình kiểm thử.",
+      "Đảm bảo bao phủ tất cả các tình huống có thể xảy ra.",
+      "Giảm thời gian kiểm thử."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 81,
+    "question": "Bước đầu tiên để xây dựng một bảng quyết định là gì?",
+    "image": null,
+    "options": [
+      "Xác định tất cả các điều kiện và hành động có thể có.",
+      "Viết các trường hợp kiểm thử cho tất cả các giá trị biên.",
+      "Tối ưu hóa mã nguồn để giảm độ phức tạp.",
+      "Xác định các lớp tương đương của dữ liệu."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 82,
+    "question": "Trong bảng quyết định, mỗi cột thường đại diện cho gì?",
+    "image": null,
+    "options": [
+      "Một lớp tương đương của dữ liệu.",
+      "Một giá trị biên cần kiểm tra.",
+      "Một tập hợp các điều kiện và hành động tương ứng.",
+      "Một yếu tố giao diện người dùng."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 83,
+    "question": "Khi nào kiểm thử bảng quyết định được coi là hữu ích nhất?",
+    "image": null,
+    "options": [
+      "Khi có nhiều giá trị biên cần kiểm tra.",
+      "Khi có nhiều điều kiện và hành động phức tạp.",
+      "Khi có nhiều lớp tương đương của dữ liệu.",
+      "Khi có nhiều yếu tố giao diện người dùng cần kiểm tra."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 84,
+    "question": "Lợi ích chính của kiểm thử bảng quyết định là gì?",
+    "image": null,
+    "options": [
+      "Giảm số lượng ca kiểm thử cần thiết bằng cách nhóm các giá trị đầu vào tương đương nhau.",
+      "Đảm bảo rằng tất cả các điều kiện và hành động tương ứng đều được kiểm tra.",
+      "Tăng độ phức tạp của quá trình kiểm thử.",
+      "Đảm bảo rằng tất cả các giá trị biên được kiểm tra."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 85,
+    "question": "Bảng quyết định trong kiểm thử phần mềm được sử dụng để làm gì?",
+    "image": null,
+    "options": [
+      "Xác định các giá trị biên cần kiểm thử.",
+      "Xác định các điều kiện và hành động tương ứng trong một hệ thống.",
+      "Xác định các lớp tương đương của dữ liệu.",
+      "Xác định các chức năng của giao diện người dùng."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 86,
+    "question": "Kiểm thử bảng quyết định (Decision Table Testing) là gì?",
+    "image": null,
+    "options": [
+      "Một kỹ thuật kiểm thử tập trung vào các giá trị biên của dải giá trị.",
+      "Một kỹ thuật kiểm thử sử dụng bảng để biểu diễn các điều kiện và hành động tương ứng.",
+      "Một kỹ thuật kiểm thử tập trung vào các lớp tương đương của dữ liệu.",
+      "Một kỹ thuật kiểm thử tập trung vào các yếu tố giao diện người dùng."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 87,
+    "question": "Mục tiêu chính của kiểm thử luồng dữ liệu là gì?",
+    "image": null,
+    "options": [
+      "Đảm bảo rằng tất cả các giá trị biên được kiểm tra.",
+      "Đảm bảo rằng tất cả các đường đi có thể có trong chương trình đều được kiểm tra.",
+      "Đảm bảo rằng các biến được khai báo, gán giá trị và sử dụng một cách chính xác.",
+      "Đảm bảo rằng tất cả các lớp tương đương của dữ liệu đều được kiểm tra."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 88,
+    "question": "Kiểm thử luồng dữ liệu (Data Flow Testing) là gì?",
+    "image": null,
+    "options": [
+      "Một kỹ thuật kiểm thử tập trung vào các giá trị biên của dải giá trị.",
+      "Một kỹ thuật kiểm thử tập trung vào các đường đi và chu trình trong đồ thị luồng điều khiển.",
+      "Một kỹ thuật kiểm thử tập trung vào sự thay đổi và sử dụng biến trong mã nguồn.",
+      "Một kỹ thuật kiểm thử tập trung vào các yếu tố giao diện người dùng."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 89,
+    "question": "Câu nào sau đây là sai khi nói về kiểm thử luồng điều khiển?",
+    "image": null,
+    "options": [
+      "Mỗi đường đi có thể được mô tả đặc điểm bởi một đầu vào và một đầu ra mong đợi",
+      "Kiểm thử luồng điều khiển không quan tâm đến các điều kiện và nhánh trong chương trình",
+      "Có hai loại đường đi là đường đi thực hiện được và đường đi không thực hiện được",
+      "Đồ thị luồng điều khiển là một đồ thị chi tiết mô tả một đơn vị chương trình"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 90,
+    "question": "Một đường đi trong đồ thị luồng điều khiển:",
+    "image": null,
+    "options": [
+      "Có đúng một đỉnh vào và một đỉnh ra",
+      "Có đúng một đỉnh vào và có thể có nhiều đỉnh ra",
+      "Có thể có nhiều đỉnh vào nhưng có đúng một đỉnh ra",
+      "Có thể có nhiều đỉnh vào và nhiều đỉnh ra"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 91,
+    "question": "Tại sao phân tích giá trị biên cung cấp những ca kiểm thử tốt",
+    "image": null,
+    "options": [
+      "Bởi vì nó là một chuẩn công nghiệp",
+      "Bởi vì lỗi thường xuyên xuất hiện trong suốt chương trình và trong các trường hợp khác nhau gần biên của các miền giá trị",
+      "Bởi vì chỉ có các lớp tương đương mà tương đương nhau từ một điểm chức năng của quan điểm được xem xét trong trường hợp kiểm thử",
+      "Bởi vì đối tượng kiểm tra được kiểm tra dưới tối đa lên tới giới hạn hiệu quả của nó."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 92,
+    "question": "Ý định của vẽ đồ thị luồng điều khiển là:",
+    "image": null,
+    "options": [
+      "Hiểu được cách đi của các luồng dữ liệu",
+      "Cho phép nhìn thấy tất cả đường đi trong chương trình",
+      "Cả A và B đều đúng",
+      "Cả A và B đều sai"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 93,
+    "question": "Với một tập dữ liệu đầu vào cho trước, chương trình sẽ thực thi?",
+    "image": null,
+    "options": [
+      "Một đường đi xác định",
+      "Có thể đi theo nhiều đường khác nhau",
+      "Không thể xác định đường đi",
+      "Cả A, B và C đều sai"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 94,
+    "question": "Đâu không phải là tiêu chuẩn chọn đường đi trong đồ thị luồng điều khiển:",
+    "image": null,
+    "options": [
+      "Statement coverage",
+      "All paths",
+      "Branch coverage",
+      "Condition coverage"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 95,
+    "question": "Phương án nào sau đây nêu rõ kết quả mong đợi của một quá trình kiểm thử?",
+    "image": null,
+    "options": [
+      "Bản đặc tả ca kiểm thử",
+      "Đặc tả thiết kế kiểm thử",
+      "Đặc tả thủ tục kiểm thử",
+      "Kết quả kiểm thử"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 96,
+    "question": "Kỹ thuật thiết kế kiểm thử nào sau đây mà các câu bên dưới mô tả đúng nhất một thủ tục để lấy được các ca kiểm thử dựa trên các đặc tả kỹ thuật của một thành phần?",
+    "image": null,
+    "options": [
+      "Kỹ thuật hộp đen",
+      "Kỹ thuật hộp trắng.",
+      "Kỹ thuật hộp kính.",
+      "Kỹ thuật dựa vào kinh nghiệm."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 97,
+    "question": "Phân vùng tương đương (Equivalence Partitioning) là?",
+    "image": null,
+    "options": [
+      "Một kỹ thuật kiểm thử hộp đen chỉ sử dụng bởi các nhà phát triển",
+      "Một kỹ thuật kiểm thử hộp đen chỉ được sử dụng trong suốt quá trình kiểm thử hệ thống",
+      "Một kỹ thuật kiểm thử hộp đen thích hợp ở tất cả các mức kiểm thử",
+      "Một kĩ thuật kiểm thử hộp trắng thích hợp với kiểm thử thành phần"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 98,
+    "question": "Ưu điểm của việc lựa chọn các path dựa trên các chuẩn (criteria)?",
+    "image": null,
+    "options": [
+      "Đảm báo tất cả các cấu trúc của chương trình được thực hiện ít nhất một lần",
+      "Tránh việc lặp lại cùng một đường đi",
+      "Lựa chọn đặc tính nào được kiểm tra",
+      "Tất cả"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 99,
+    "question": "Ai là người có ít khả năng nhất tham gia vào việc xem xét lại yêu cầu:",
+    "image": null,
+    "options": [
+      "Nhà phân tích kinh doanh",
+      "Khách hàng",
+      "Người dùng",
+      "Quản trị dự án"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 100,
+    "question": "Điều nào sau đây là sai?",
+    "image": null,
+    "options": [
+      "Sự cố luôn phải được cố định.",
+      "Một sự cố xảy ra khi kết quả mong đợi và thực tế khác nhau.",
+      "Sự cố có thể được phân tích để hỗ trợ trong việc cải tiến quy trình thử nghiệm.",
+      "Một sự cố có thể được đưa ra khi nó trái với tài liệu."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 101,
+    "question": "Điều nào sau đây là không đúng với sự cố?",
+    "image": null,
+    "options": [
+      "Giải quyết sự cố là trách nhiệm của các tác giả của phần mềm.",
+      "Sự cố có thể được đưa ra chống lại yêu cầu người dùng.",
+      "Yêu cầu xác minh sự cố và / hoặc sửa chữa.",
+      "Sự cố được đưa ra khi dự kiến và kết quả thực tế khác nhau"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 102,
+    "question": "Lỗi che dấu là:",
+    "image": null,
+    "options": [
+      "Lỗi điều kiện giấu một điều kiện lỗi",
+      "Tạo ra một trường hợp thử nghiệm mà không tiết lộ một lỗi",
+      "Lỗi che dấu bởi nhà phát triển",
+      "Che dấu bởi một tester"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 103,
+    "question": "Chọn dạng sai về “luồng dữ liệu không bình thường”",
+    "image": null,
+    "options": [
+      "Định nghĩa và được định nghĩa lại.",
+      "Chưa được định nghĩa nhưng lại được sử dụng",
+      "Được định nghĩa nhưng không được sử dụng",
+      "Không được định nghĩa ngoài hàm, nhưng trong hàm được định nghĩa và được sử dụng."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 104,
+    "question": "Câu nào không đúng trong kỹ thuật kiểm thử hộp đen?",
+    "image": null,
+    "options": [
+      "Kiểm thử luồng dữ liệu (data flow testing)",
+      "Kiểm thử dựa trên phân hoạch lớp tương đương (equivalence class partitioning)",
+      "Phân tích giá trị biên (boundary value analysis)",
+      "Kiểm thử dựa trên bảng quyết định (decision table testing)"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 105,
+    "question": "Điều nào sau đây là không đúng về tiêu chuẩn kiểm thử bao phủ",
+    "image": null,
+    "options": [
+      "Tiêu chuẩn kiểm thử bao phủ có thể được đo trong điều kiện của các khoản được thực hiện bởi bộ kiểm thử.",
+      "Phạm vi của tiêu chuẩn kiểm thử bao phủ là phần trăm số yêu cầu của người dùng được thực hiện qua.",
+      "Phạm vi của tiêu chuẩn kiểm thử bao phủ là phần trăm của lỗi được tìm thấy",
+      "Tiêu chuẩn kiểm thử bao phủ thường được sử dụng khi chỉ rõ tiêu chuẩn kiểm thử hoàn toàn."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 106,
+    "question": "Chọn đúng về “luồng dữ liệu không bình thường”",
+    "image": null,
+    "options": [
+      "Định nghĩa đi định nghĩa lại",
+      "Định nghĩa nhưng khi sử dụng thì gán giá trị sai.",
+      "Sử dụng nhưng được định nghĩa là biến cá nhân (private) của lớp.",
+      "Sử dụng nhưng được định nghĩa là biến công cộng (public) của lớp."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 107,
+    "question": "Chọn câu không đúng về “luồng dữ liệu không bình thường”",
+    "image": null,
+    "options": [
+      "Luồng dữ liệu không bình thường là kiểm thử tĩnh của kiểm thử luồng dữ liệu",
+      "Luồng dữ liệu không bình thường là kiểm thử động của kiểm thử luồng dữ liệu",
+      "Nó có thể xảy ra làm chương trình lỗi.",
+      "Nó có 3 dạng là định nghĩa đi định nghĩa lại, chưa được định nghĩa nhưng lại được sử dụng và được định nghĩa nhưng không được sử dụng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 108,
+    "question": "Đâu là kỹ thuật phù hợp nhất đối với mối quan hệ giữa dữ liệu vào và kết quả đầu ra trong việc chuẩn bị dữ liệu kiểm thử, kiểm thử các chức năng của chương trình.",
+    "image": null,
+    "options": [
+      "Kiểm thử kiểu Top -down",
+      "Kiểm thử hộp đen",
+      "Kiểm thử Bottom -up",
+      "Kiểm thử hộp trắng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 109,
+    "question": "Kỹ thuật kiểm thử hộp trắng (white box testing) còn được gọi là:",
+    "image": null,
+    "options": [
+      "Kiểm thử cấu trúc",
+      "Kiểm thử dựa trên thiết kế",
+      "Kỹ thuật đoán lỗi",
+      "Kỹ thuật kiểm thử dựa trên kinh nghiệm"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 110,
+    "question": "Phát biểu nào sau đây là đúng về kiểm thử cấu trúc ?",
+    "image": null,
+    "options": [
+      "Còn gọi là kiểm thử hộp đen",
+      "Còn gọi là kiểm thử hộp trắng",
+      "Còn gọi là kiểm thử chức năng",
+      "Không có đáp án nào đúng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 111,
+    "question": "Điều kiện cần của feasible path là gì?",
+    "image": null,
+    "options": [
+      "Simple path",
+      "Complete path",
+      "Loop-free path",
+      "Clear path"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 112,
+    "question": "Một biến đang ở trạng thái Defined and Referenced có thể trực tiếp chuyển về trạng thái Abnormal không?",
+    "image": null,
+    "options": [
+      "Có",
+      "Không",
+      "Tùy trường hợp",
+      "Không tồn tại trạng thái Abnormal của biến"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 113,
+    "question": "Câu nào là không đúng về kiểm thử hệ thống?",
+    "image": null,
+    "options": [
+      "Kiểm thử hệ thống được thực hiện bằng các nhóm độc lập.",
+      "Kiểm thử chức năng được sử dụng nhiều hơn kiểm thử cấu trúc.",
+      "Để sửa những lỗi thiếu sót khi kiểm thử chức năng phát hiện ra là rất đắt.",
+      "Người dùng cuối được tham gia vào việc kiểm thử hệ thống."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 114,
+    "question": "Kiểm thử phi chức năng hệ thống là?",
+    "image": null,
+    "options": [
+      "Kiểm thử tất cả mọi nơi trong hệ thống mà không có chức năng chính xác",
+      "Kiểm thử chất lượng các thuộc tính của hệ thống bao gồm việc thực hiện và có dùng được hay không",
+      "Kiểm thử chức năng cho hệ thống là chỉ kiểm thử theo yêu cầu của phần mềm cho chức năng đó",
+      "Kiểm thử các chức năng không nên có"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 115,
+    "question": "Kiểm thử chức năng thực hiện ở giai đoạn nào?",
+    "image": null,
+    "options": [
+      "Trước công đoạn lập trình, xây dựng sản phẩm.",
+      "Sau khi hoàn thành sản phẩm.",
+      "Thực hiện trong quá trình hoàn thành sản phẩm.",
+      "Tùy trường hợp có thể tiến hành liên tục trong quá trình xây dựng phần mềm theo hình thức vét cạn."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 116,
+    "question": "Tìm phương án không phù hợp?",
+    "image": null,
+    "options": [
+      "Yêu cầu các công cụ quản lý - Cho phép các xét nghiệm cá nhân để được theo dõi",
+      "Cấu hình các công cụ quản lý - Kiểm tra cho nhất quán",
+      "Kiểm tra các công cụ thiết kế - Tạo đầu vào thử nghiệm",
+      "Kiểm tra dữ liệu chuẩn bị các công cụ thao tác cơ sở dữ liệu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 117,
+    "question": "Một kỹ thuật thiết kế kiểm thử là?",
+    "image": null,
+    "options": [
+      "Một quá trình lựa chọn các ca kiểm thử",
+      "Một quá trình để xác định kết quả mong đợi",
+      "Một phương pháp để đo chất lượng của phần mềm",
+      "Một phương pháp để đo lường trong một kế hoạch kiểm thử những gì đã được thực hiện"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 118,
+    "question": "Phát biểu nào sau đây là đúng ?",
+    "image": null,
+    "options": [
+      "Kiểm thử chức năng là một phần của kiểm thử hệ thống.",
+      "Dữ liệu của kiểm thử chức năng xuất phát từ đặc tả.",
+      "Kiểm thử chức năng là kiểm thử hộp đen.",
+      "Hạn chế của kiểm thử chức năng là khó thực hiện, chi phí cao."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 119,
+    "question": "Testing process bao gồm?",
+    "image": null,
+    "options": [
+      "Kế hoạch test và test cases",
+      "Test log và test status",
+      "Dấu vết của lỗi",
+      "Tất cả phương án trên"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 120,
+    "question": "Điều nào trong các điều dưới đây về Kiểm thử hệ thống là không đúng?",
+    "image": null,
+    "options": [
+      "Kiểm thử hệ thống thường được thực hiện bởi các nhóm độc lập",
+      "Lỗi được tìm thấy khi kiểm thử hệ thống thường rất có chi phí rất tốn kém",
+      "Người dùng nên tham gia vào quá trình thử nghiệm",
+      "Kiểm thử chức năng được thực hiện nhiều hơn kiểm thử cấu trúc"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 121,
+    "question": "Cách nào trong các cách sau đây có thể kiểm tra tính kiểm tra được?",
+    "image": null,
+    "options": [
+      "Tạo mô tả yêu cầu “Hệ thống phải thực hiện X”.",
+      "Đóng gói các môt tả yêu cầu để tạo ra một đối tượng kiểm thử: ”Xác minh hệ thống thực hiện X một cách chính xác”.",
+      "Xem lại đối tượng kiểm thử và tìm xem nó có thể thực hiện giả định rằng hệ thống và môi trường kiểm tra có sẵn.",
+      "Cả 3 cách trên."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 122,
+    "question": "Đâu là định nghĩa về đường đi đơn giản (simple path)?",
+    "image": null,
+    "options": [
+      "Một đường đi đơn giản là một đường đi trong đó tất cả các node trừ node đầu và node cuối phải phân biệt.",
+      "Một đường đi đơn giản là một đường đi trong đó tất cả các node phải phân biệt.",
+      "Một đường đi đơn giản là một đường đi từ node đầu tới node cuối.",
+      "Cả 3 ý trên đều sai."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 123,
+    "question": "Một đồ thị luồng dữ liệu là một biểu đồ được tạo trực tiếp như sau?",
+    "image": null,
+    "options": [
+      "Một chuỗi của các định nghĩa và c -uses có liên quan tới mỗi node của đồ thị.",
+      "Một tập các p -uses liên quan tới mỗi cạnh của đồ thị.",
+      "Có một node khởi tạo và một node kết thúc.",
+      "Cả 3 ý trên đều đúng."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 124,
+    "question": "Kỹ thuật thiết kế kiểm thử nào sau đây mà các câu bên dưới mô tả đúng nhất một thủ tục để lấy được các ca kiểm thử dựa trên các đặc tả kỹ thuật của một thành phần?",
+    "image": null,
+    "options": [
+      "Kỹ thuật hộp đen",
+      "Kỹ thuật hộp trắng.",
+      "Kỹ thuật hộp kính.",
+      "Kỹ thuật dựa vào kinh nghiệm"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 125,
+    "question": "Góc nhìn người sản xuất (Manufacturing view) quan tâm đến yếu tố nào sau đây?",
+    "image": null,
+    "options": [
+      "Số lượng lỗi và Chi phí làm lại",
+      "Số passed testcase trên tổng số các testcase.",
+      "Tính dễ hiểu và dễ thao tác.",
+      "Cả ba yếu tố trên"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 126,
+    "question": "Trong các ý sau đây ý nào là quan trọng nhất trong việc lựa chọn phương pháp kiểm thử?",
+    "image": null,
+    "options": [
+      "Sử dụng các công cụ có sẵn để hỗ trợ các phương pháp được đề xuất.",
+      "Ngân sách cho phép đào tạo trong việc đề xuất các phương pháp.",
+      "Sử dụng các kỹ năng và kinh nghiệm có sẵn trong các phương pháp được đề xuất.",
+      "Các nhóm kiểm thử sẵn sàng để tìm hiểu các kỹ thuật mới."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 127,
+    "question": "Chọn phát biểu đúng nhất trong các phát biểu sau:",
+    "image": null,
+    "options": [
+      "Mục đích của thử nghiệm beta là để tìm các thiếu sót,và để có được thông tin phản hồi từ các lĩnh vực về khả năng sử dụng của sản phẩm.",
+      "Mục đích của thử nghiệm beta không phải là để tìm các thiếu sót, mà để có được thông tin phản hồi từ các lĩnh vực về khả năng sử dụng của sản phẩm.",
+      "Quyết định về việc khi nào phát hành hệ thống cho khách hàng phiên bản beta được thực hiện bởi nhóm phát triển phần mềm.",
+      "Có hai loại beta là : tiếp thị beta và kĩ thuật beta."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 128,
+    "question": "Nhận xét đúng về mô hình lỗi (Defect Model):",
+    "image": null,
+    "options": [
+      "Đại diện cho vòng đời của một lỗi từ khi báo cáo đến khi kết thúc thông qua các luồng trạng thái.",
+      "Là mô hình mô tả luồng dữ liệu của hệ thống",
+      "Là mô hình mô tả các thực thể trong cơ sở dẽ liệu",
+      "Là mô hình mô tả các chức năng của hệ thống"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 129,
+    "question": "Nhận xét đúng về các khái niệm trong mô hình lỗi (Defect Model):",
+    "image": null,
+    "options": [
+      "Trong mô hình lỗi có",
+      "khái niệm: lỗi nhẹ, lỗi quan trọng 2 Trong mô hình lỗi có 2 khái niệm: độ ưu tiên, độ nghiêm trọng",
+      "Trông mô hình lỗi có 2 khái niệm: độ ưu tiên, lỗi quan trọng",
+      "Tất cả các đáp án đều sai"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 130,
+    "question": "Thành phần nào không nằm trong kiểm thử beta:",
+    "image": null,
+    "options": [
+      "Thị trường (Marketing beta)",
+      "Kĩ thuật (Technical beta)",
+      "Chấp nhận (Acceptance beta)",
+      "Điều kiện (Predicate beta)"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 131,
+    "question": "Yếu tố nào không phải mục tiêu của kiểm thử chấp nhận?",
+    "image": null,
+    "options": [
+      "Đảm bảo hệ thống thỏa mãn kịch bản trước đó",
+      "Phát hiện và giải quyết vấn đề không nhất quán",
+      "Xác định sự sẵn sàng hoạt động của hệ thống",
+      "Xác định dữ liệu đầu vào và đầu ra của hệ thống"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 132,
+    "question": "Phát biểu nào sau đây chưa chính xác:",
+    "image": null,
+    "options": [
+      "Kiểm thử hiệu năng có thể được hoàn thành trong suốt quá trình kiểm thử đơn vị cũng như kiểm thử toàn bộ hệ thống.",
+      "Kiểm thử chấp nhận không cần thiết phải bao gồm kiểm thử hồi quy.",
+      "Các hoạt động thẩm định không nên liên quan tới các “Tester” (Ví dụ các hoạt động như “Review” hay “Inspection” …).",
+      "Môi trường kiểm thử càng giống với môi trường sản xuất phần mềm càng tốt."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 133,
+    "question": "Review ngang hàng hay còn được gọi là",
+    "image": null,
+    "options": [
+      "Inspection",
+      "Walkthrough",
+      "Technical Review",
+      "Formal Review"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 134,
+    "question": "Tiêu chuẩn nào sau đây không nằm trong 7 tiêu chuẩn kiểm thử luồng dữ liệu:",
+    "image": null,
+    "options": [
+      "All -defs",
+      "All -Clear -paths",
+      "All - c -uses",
+      "All - p -uses"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 135,
+    "question": "Kiểm thử luồng dữ liệu là:",
+    "image": null,
+    "options": [
+      "Kiểm thử tĩnh",
+      "Kiểm thử động",
+      "Kiểm thử hộp đen",
+      "Có thể thực hiện cả kiểm thử tĩnh và kiểm thử động"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 136,
+    "question": "Tại sao phân tích giá trị biên cung cấp những ca kiểm thử tốt",
+    "image": null,
+    "options": [
+      "Bởi vì nó là một chuẩn công nghiệp",
+      "Bởi vì lỗi thường xuyên xuất hiện trong suốt chương trình và trong các trường hợp khác nhau gần biên của các miền giá trị",
+      "Bởi vì chỉ có các lớp tương đương mà tương đương nhau từ một điểm chức năng của quan điểm được xem xét trong trường hợp kiểm thử",
+      "Bởi vì đối tượng kiểm tra được kiểm tra dưới tối đa lên tới giới hạn hiệu quả của nó."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 137,
+    "question": "Testing process bao gồm:",
+    "image": null,
+    "options": [
+      "Kế hoạch test và test cases",
+      "Test log và test status",
+      "Dấu vết của lỗi",
+      "Tất cả phương án trên"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 138,
+    "question": "Tại sao người kiểm thử lại phụ thuộc vào quản lý cấu hình?",
+    "image": null,
+    "options": [
+      "Bởi vì quản lý cấu hình đảm bảo rằng chúng ta biết chính xác phiên bản của testware và đối tượng test.",
+      "Bởi vì việc tiến hành kiểm thử không được tiến hành nếu không có sự đồng ý của bảng điều khiển thay đổi.",
+      "Bởi vì những thay đổi trong kiểm thử đối tượng luôn luôn là chủ đề để quản lý cấu hình.",
+      "Bởi vì quản lý cấu hình đảm bảo cấu hình đúng cho các công cụ kiểm thử."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 139,
+    "question": "Những item nào nên được đặt dưới sự quản lý cấu hình?",
+    "image": null,
+    "options": [
+      "kiểm thử đối tượng, kiểm thử cụ thể và môi trường.",
+      "vấn đề báo cáo và kiểm thử cụ thể.",
+      "chỉ có kiểm thử đối tượng. Các test case cần được thích nghi trong khi kiểm thử nhanh.",
+      "kiểm thử đối tượng và kiểm thử cụ thể."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 140,
+    "question": "Trong kiểm thử giá trị biên nguyên tắc kiểm thử các dữ liệu vào không gồm loại nào dưới đây",
+    "image": null,
+    "options": [
+      "Giá trị nhỏ nhất",
+      "Giá trị lớn nhất",
+      "Giá trị bình thường",
+      "Dữ liệu vào bao gồm cả 3 loại trên."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 141,
+    "question": "Equivalence class: Một trường textbox trong from nhập liệu có khoảng giá trị chấp nhận trong khoảng 18 – 25. Hãy chỉ gia lớp giá trị không hợp lệ. ",
+    "image": null,
+    "options": [
+      "27",
+      "19",
+      "24",
+      "21"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 142,
+    "question": "Một failure là:",
+    "image": null,
+    "options": [
+      "Tìm th ấy m ột l ỗi trong ph ần m ềm.",
+      "Các hành vi bên ngoài c ủa m ột h ệ th ống không phù h ợp v ới quy đ ịnh v ề đ ặc đi ểm k ỹ thu ật h ệ th ống.",
+      "Chi phí phát tri ển h ệ th ống cao.",
+      "M ột hành đ ộng c ủa con ngư ời t ạo ra m ột k ết qu ả không chính xác."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 143,
+    "question": "Trong bảng thuật ngữ ISTQB, từ “bug” đồng nghĩa với từ nào?",
+    "image": null,
+    "options": [
+      "Incident (sự cố).",
+      "Defect (khuyết tật).",
+      "Mistake (sai lầm).",
+      "Error (lỗi)."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 144,
+    "question": "Câu nào dưới đây đánh giá tốt nhất về các nguyên tắc kiểm thử được áp dụng trong suốt vòng đời kiểm thử?",
+    "image": null,
+    "options": [
+      "Nguyên tắc kiểm thử chỉ ảnh hưởng đến việc chuẩn bị kiểm thử.",
+      "Nguyên tắc kiểm thử chỉ ảnh hưởng đến các hoạt động thực hiện kiểm thử.",
+      "Nguyên tắc kiểm thử ảnh hưởng đến hoạt động kiểm thử đầu như review.",
+      "Nguyên tắc kiểm thử ảnh hưởng các hoạt động trong suốt vòng đời kiểm thử."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 145,
+    "question": "Bộ test suite đầy đủ bao gồm?",
+    "image": null,
+    "options": [
+      "Tất cả các kết hợp của dữ liệu đầu vào và điều kiện tiên quyết.",
+      "Tất cả các kết hợp của dữ liệu đầu vào và dữ liệu đầu ra.",
+      "Tất cả các cặp dữ liệu đầu vào và điều kiện tiên quyết.",
+      "Tất cả các trạng thái và các quá trình chuyển đổi trạng thái."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 146,
+    "question": "Vai trò của việc thiết kế ca kiểm thử (test case) A. Tạo ra các ca kiểm thử tốt nhất có khả năng phát hiện ra lỗi, sai sót của phần mềm một cách nhiều nhất. B. Tạo ra các ca kiểm thử có chi phí rẻ nhất, đồng thời tốn ít thời gian và công sức nhất. C. Tạo ra các ca kiểm thử chỉ nhằm mục đích tìm ra lỗi. D. Cả A và B",
+    "image": null,
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 147,
+    "question": "Khái niệm \"cyclomatic complexity\" (độ phức tạp chu trình) liên quan đến đồ thị chương trình được sử dụng để làm gì?",
+    "image": null,
+    "options": [
+      "Đo độ phức tạp của mã nguồn dựa trên số lượng biến.",
+      "Đo độ phức tạp của luồng điều khiển dựa trên số lượng đường đi độc lập.",
+      "Đo độ phức tạp của chương trình dựa trên số lượng hàm.",
+      "Đo hiệu suất của chương trình."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 148,
+    "question": "Độ phức tạp chu trình (Cyclomatic Complexity) là gì trong kiểm thử đường đi cơ bản?",
+    "image": null,
+    "options": [
+      "Số lượng đường đi có thể có trong một chương trình.",
+      "Số lượng nút trong đồ thị luồng điều khiển.",
+      "Số lượng cạnh trong đồ thị luồng điều khiển.",
+      "Một chỉ số đo độ phức tạp của chương trình, tính bằng cách sử dụng số lượng cạnh và nút (đỉnh) trong đồ thị luồng điều khiển (đồ thị chương trình)."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 149,
+    "question": "Tại sao kiểm thử luồng dữ liệu lại quan trọng đối với chất lượng phần mềm?",
+    "image": null,
+    "options": [
+      "Nó giúp tối ưu hóa mã nguồn để giảm độ phức tạp.",
+      "Nó đảm bảo rằng tất cả các biến được xử lý một cách chính xác, từ đó giảm thiểu lỗi logic và thời gian chạy.",
+      "Nó giúp tăng tốc độ chạy của chương trình.",
+      "Nó đảm bảo rằng tất cả các chức năng của giao diện người dùng đều hoạt động đúng."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 150,
+    "question": "Đỉnh hợp nhất được gán nhãn như thế nào trong đồ thị luồng điều khiển:",
+    "image": null,
+    "options": [
+      "Gán nhãn bởi một số nguyên",
+      "Gán nhãn bởi một tên xác định",
+      "Gán nhãn bởi một ký tự",
+      "Không gán nhãn"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 151,
+    "question": "Để kiểm tra một chức năng, lập trình viên phải viết một …….., nó gọi chức năng và khai thác nó để kiểm tra?",
+    "image": null,
+    "options": [
+      "Stub",
+      "Driver",
+      "Proxy",
+      "Không đáp án nào"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 152,
+    "question": "Thế nào là bao phủ câu lệnh (statement coverage):",
+    "image": null,
+    "options": [
+      "Thực hiện mọi câu lệnh trong chương trình ít nhất một lần",
+      "Thực hiện ít nhất một câu lệnh trong chương trình",
+      "Thực hiện tất cả các đường đi trong chương trình",
+      "Tất cả đều đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 153,
+    "question": "Thế nào là bao phủ rẽ nhánh (branch coverage):",
+    "image": null,
+    "options": [
+      "Thực hiện mọi câu lệnh trong chương trình ít nhất một lần",
+      "Thực hiện tất cả các lệnh rẽ nhánh trong chương trình",
+      "Thực hiện ít nhất một đường đi trong chương trình",
+      "Thực hiện ít nhất một câu lệnh trong chương trình"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 154,
+    "question": "Thử nghiệm đủ đã được thực hiện khi:",
+    "image": null,
+    "options": [
+      "Hết thời gian.",
+      "Mức độ cần thiết của sự tin cậy đã đạt được.",
+      "Không còn lỗi được tìm thấy.",
+      "Người dùng sẽ không tìm thấy bất kỳ lỗi nghiêm trọng."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 155,
+    "question": "Điều nào sau đây là sai?",
+    "image": null,
+    "options": [
+      "Trong hệ thống khác nhau một hai lỗi khác nhau có thể tìm ra ở các môi trường khác nhau.",
+      "Một hệ thống là nhất thiết phải đáng tin cậy hơn sau khi gỡ lỗi cho việc loại bỏ các lỗi.",
+      "Một lỗi cần không ảnh hưởng đến độ tin cậy của hệ thống.",
+      "Không bị phát hiện sai sót có thể dẫn đến lỗi và cuối cùng đến hành vi không chính xác."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 156,
+    "question": "Câu nào là đúng về kiểm thử hộp trắng và đen:",
+    "image": null,
+    "options": [
+      "Phân hoạch tương đương, Kiểm thử dựa trên bảng quyết định và kiểm thử luồng kiểm soát là kiểm thử hộp trắng.",
+      "Phân hoạch tương đương, Phân tích giá trị bao, kiểm thử luồng dữ liệu là kiểm thử hộp đen.",
+      "Phân hoạch tương đương, Chuyển trạng thái, kiểm thử ca sử dụng là kiểm thử hộp đen.",
+      "Phân hoạch tương đương, Chuyển trạng thái, kiểm thử ca sử dụng và Kiểm thử dựa trên bảng quyết định là kiểm thử hộp trắng."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 157,
+    "question": "Chọn quan hệ sai giữa các tiêu chuẩn kiểm thử luồng dữ liệu?",
+    "image": null,
+    "options": [
+      "All -paths chứa All -du -paths",
+      "All - p -uses chứa All -branches",
+      "All -branches chứa All -statements",
+      "All -defs chứa All - c -uses"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 158,
+    "question": "Câu nào dưới đây không đúng khi nói về kiểm thử chức năng?",
+    "image": null,
+    "options": [
+      "Người kiểm thử phần mềm không cần có 1 kiến thức sâu rộng về đặc tả và ngôn ngữ lập trình?",
+      "Mô hình kiểm thử hộp đen chỉ tập chung vào các yêu cầu chức năng của phần mềm mà không quan tâm tới cách thức hoạt động của các mã lệnh bên trong chương trình phần mềm.",
+      "Tất cả các giá trị đầu vào có thể có đều được kiểm tra",
+      "Kiểm thử ngẫu nhiên Mục đích là để lựa chọn một số đầu vào kiểm tra để phát hiện sự thất bại đầu tiên"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 159,
+    "question": "Các đặc điểm kỹ thuật mô tả các bước cần thiết để vận hành hệ thống và thực hiện các trường hợp thử nghiệm để thực hiện thiết kế thử nghiệm có liên quan?",
+    "image": null,
+    "options": [
+      "Trường hợp thử nghiệm kỹ thuật",
+      "Kiểm tra thiết kế kỹ thuật",
+      "Thủ tục kiểm tra kỹ thuật",
+      "Không có"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 160,
+    "question": "Trong kiểm thử hệ thống? Kỹ thuật thiết kế kiểm thử nào sau đây mà các câu bên dưới mô tả đúng nhất một thủ tục để lấy được các ca kiểm thử dựa trên các đặc tả kỹ thuật của một thành phần?",
+    "image": null,
+    "options": [
+      "Kỹ thuật hộp đen",
+      "Kỹ thuật hộp trắng.",
+      "Kỹ thuật hộp kính.",
+      "Kỹ thuật dựa vào kinh nghiệm."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 161,
+    "question": "Các yếu tố nào cần được xem xét trong quá trình thiết kế hệ thống kiểm thử?",
+    "image": null,
+    "options": [
+      "Coverage metrics , Effectiveness",
+      "Productivity, Validation",
+      "Maintenance, User skills",
+      "Tất cả các phương án trên."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 162,
+    "question": "Điều nào sau đây là đúng về inferred requirement? 1. Inferred requirement là một trong những hệ thống được dự kiến để hỗ trợ, nhưng không được quy định rõ ràng. 2. Inferred requirement cần được kiểm tra giống như các yêu cầu được quy định rõ rang 3. Inferred requirement là hệ thống những yêu cầu thu thập từ người sư dụng. 4. Phương án A và B là đúng",
+    "image": null,
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 163,
+    "question": "Chọn câu sai trong các câu sau?",
+    "image": null,
+    "options": [
+      "Có 3 loại luồng dữ liệu không bình thường",
+      "Cạnh của đồ thị luồng dữ liệu là các p-use",
+      "Có thể phát hiện luồng dữ liệu không khả thi bằng các khái niệm xác định và sử dụng biến",
+      "Kiểm thử luồng điều khiển có khả năng phát hiện lỗi mạnh hơn kiểm thử luồng dữ liệu"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 164,
+    "question": "Công cụ nào sau đây hay được dùng trong kiểm thử đơn vị",
+    "image": null,
+    "options": [
+      "Selenium IDE",
+      "RTH",
+      "Jmeter",
+      "JUnit"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 165,
+    "question": "Unit test trước khi kiểm thử cần",
+    "image": null,
+    "options": [
+      "Không cần gì",
+      "Phân tích yêu cầu",
+      "Chuẩn bị trước các ca kiểm thử hoặc kịch bản kiểm thử",
+      "Thiết kế các lớp"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 166,
+    "question": "Trong đồ thị chương trình (program graph)",
+    "image": null,
+    "options": [
+      "Các đỉnh là các câu lệnh/đoạn lệnh",
+      "Các cạnh là các câu lệnh",
+      "Các cạnh là các đoạn lệnh",
+      "Các đỉnh là câu lệnh rẽ nhánh"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 167,
+    "question": "Đồ thị chương trình là gì?",
+    "image": null,
+    "options": [
+      "Một ngôn ngữ lập trình đồ họa.",
+      "Một công cụ để kiểm tra lỗi cú pháp trong mã nguồn.",
+      "Một loại thuật toán để tối ưu hóa mã nguồn.",
+      "Một cách biểu diễn cấu trúc chương trình bằng cách sử dụng các đỉnh và cạnh."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 168,
+    "question": "Ký hiệu không sử dụng trong đồ thị luồng điều khiển: {{IMAGE}}",
+    "image": "/imgs/image.png",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 169,
+    "question": "Các đường đi được chọn là:",
+    "image": null,
+    "options": [
+      "Tất cả các đường đi có trong đồ thị luồng điều khiển",
+      "Đường đi được chọn trong đồ thị luồng điều khiển thỏa mãn các tiêu chuẩn chọn đường đi",
+      "Đường đi trong đồ thị luồng điều khiển mà có thể thực thi được",
+      "Tất cả đều sai"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 170,
+    "question": "Chúng ta chia kiểm thử thành các giai đoạn tách biệt vì:",
+    "image": null,
+    "options": [
+      "Mỗi giai đoạn kiểm thử có một mục đích khác nhau.",
+      "Dễ dàng hơn để quản lý trong các giai đoạn kiểm thử.",
+      "Chúng ta có thể chạy thử nghiệm các test khác nhau trên các môi trường khác nhau.",
+      "Nhiều giai đoạn hơn thì sẽ kiểm thử chất lượng hơn"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 171,
+    "question": "Phân tích luồng dữ liệu nghiên cứu vấn đề gì :",
+    "image": null,
+    "options": [
+      "Tỷ lệ thay đổi giá trị dữ liệu như thi hành chương trình",
+      "Sự sử dụng dữ liệu trên những con đường xuyên suốt mã chương trình.",
+      "Bản chất phức tạp của mã chương trình",
+      "Khả năng bị hiệu ứng nút cổ chai của chương trình."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 172,
+    "question": "Kỹ thuật kiểm thử nào dưới đây không thể mô phỏng được tình huống thật ?",
+    "image": null,
+    "options": [
+      "Kiểm thử chức năng",
+      "Kiểm thử cấu trúc",
+      "Cả A và B.",
+      "Không có đáp án nào đúng."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 173,
+    "question": "Data flow anomaly xảy ra do đâu?",
+    "image": null,
+    "options": [
+      "Dữ liệu",
+      "Môi trường",
+      "Lỗi lập trình",
+      "Người quản lý"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 174,
+    "question": "Equivalence class: Một trường textbox trong 1 from nhập liệu có khoảng giá trị chấp nhận trong khoảng 18 – 25. Hãy chỉ gia lớp giá trị không hợp lệ? ",
+    "image": null,
+    "options": [
+      "17",
+      "19",
+      "24",
+      "21"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 175,
+    "question": "Mục tiêu của review meeting là gì?",
+    "image": null,
+    "options": [
+      "Xác đinh vấn đề với thiết kế",
+      "Giải quyết vấn đề với thiết kế",
+      "Xác đinh vấn đề và giải quyết vấn đề với thiết kế",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 176,
+    "question": "Test case Escapes (TCE) là gì ?",
+    "image": null,
+    "options": [
+      "Ca kiểm thử không được duyệt",
+      "Sự gia tăng đáng kể của số ca kiểm thử lọt",
+      "Ca kiểm thử vô tác dụng",
+      "Ca kiểm thử lớn quá mức cho phép"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 177,
+    "question": "Cái nào không phải là một pha của Fundamental Test Process?",
+    "image": null,
+    "options": [
+      "Test Planning and Control",
+      "Test implementation and Execution",
+      "Requirement Analysis",
+      "Evaluating Exit criteria and reporting"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 178,
+    "question": "Kiểm thử luồng dữ liệu là một kỹ thuật kiểm thử cấu trúc điều khiển, và tiêu chuẩn được sử dụng để thiết kế các ca kiểm thử là:",
+    "image": null,
+    "options": [
+      "Dựa trên cơ sở kiểm thử đường",
+      "Thực hiện các điều kiện logic trong một module chương trình",
+      "Lựa chọn các đường kiểm thử dựa trên vị trí và sử dụng của các biến",
+      "Tập trung vào kiểm thử tính hợp lệ của cấu trúc vòng lặp."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 179,
+    "question": "Một node i có một định nghĩa toàn cục của biến x nếu node i có một định nghĩa của x và bắt buộc phải có một đường đi định nghĩa rõ ràng (def-clear path) từ node i tới:",
+    "image": null,
+    "options": [
+      "Node chứa một global c-use của biến x và cạnh chứa một puse của biến x.",
+      "Node chứa một global c-use của biến x hoặc cạnh chứa một p-use của biến x.",
+      "Cả 2 câu trên đều đúng.",
+      "Cả 2 câu trên đều sai."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 180,
+    "question": "Cái gì là quan trọng trong việc quyết định kĩ thuật test được sử dụng:",
+    "image": null,
+    "options": [
+      "Đặc biệt",
+      "Mục đích test",
+      "Có công cụ hỗ trợ",
+      "Thích hợp cho kiểm thử ứng dụng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 181,
+    "question": "Đứng theo góc nhìn của người làm phần mềm thì phần mềm được gọi là chất lượng là:",
+    "image": null,
+    "options": [
+      "Tính Module hóa cao.",
+      "Đầy đủ các loại tài liệu nghiệp vụ cần thiết.",
+      "Code rõ ràng, dễ hiểu.",
+      "Tất cả các phương án trên."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 182,
+    "question": "Loại kiểm thử nào sau đây, được gọi là kiểm thử phi chức năng (non-fuction testing)?",
+    "image": null,
+    "options": [
+      "Chỉ Load Test.",
+      "Chỉ Stress Test.",
+      "Chỉ Security Test.",
+      "Cả Load Test, Stress Test và Security Test."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 183,
+    "question": "Framework nào được sử dụng cho kiểm thử đơn vị trên nền C#",
+    "image": null,
+    "options": [
+      "JUnit",
+      "NUnit",
+      "CPPUnit",
+      "FUnit"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 184,
+    "question": "CPPUnit hỗ trợ kiểm thử đơn vị cho ngôn ngữ lập trình nào",
+    "image": null,
+    "options": [
+      "Java",
+      "Python",
+      "C++",
+      "C#"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 185,
+    "question": "Junit chạy trên nền ngôn ngữ nào",
+    "image": null,
+    "options": [
+      "C++",
+      "Java",
+      "PHP",
+      "Trên tất cả các ngôn ngữ"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 186,
+    "question": "Một ứng dụng ngân hàng xác định tín dụng của khách hàng. Các ứng dụng sử dụng một bộ quy tắc để xác định giới hạn trên của tín dụng. Kỹ thuật kiểm thử hộp đen nào là tốt nhất cho kiểm thử ứng dụng?",
+    "image": null,
+    "options": [
+      "Kiểm thử lớp tương đương",
+      "Kiểm thử giá trị biên",
+      "Kiểm thử lớp tương đương và kiểm thử giá trị biên",
+      "Kiểm thử bảng quyết định"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 187,
+    "question": "Đường đi (đường dẫn) khả thi là đường như thế nào?",
+    "image": null,
+    "options": [
+      "Có tồn tại đầu vào để đường đi được thực hiện",
+      "Là đường đi qua tất cả các đỉnh",
+      "Không có đầu vào để thực thi đường đi",
+      "Là đường ngắn nhất đi từ đỉnh đầu đến đỉnh cuối"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 188,
+    "question": "Đường đi (đường dẫn) không khả thi là đường như thế nào?",
+    "image": null,
+    "options": [
+      "Có tồn tại đầu vào để đường đi được thực hiện",
+      "Là đường đi qua tất cả các đỉnh",
+      "Không có đầu vào để thực thi đường đi",
+      "Là đường ngắn nhất đi từ đỉnh đầu đến đỉnh cuối"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 189,
+    "question": "Cạnh trong đồ thị chương trình thường đại diện cho gì?",
+    "image": null,
+    "options": [
+      "Luồng điều khiển giữa các lệnh hoặc khối lệnh.",
+      "Sự phụ thuộc giữa các module.",
+      "Sự truyền dữ liệu giữa các biến.",
+      "Mối quan hệ giữa các lớp."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 190,
+    "question": "Cho đoạn giả mã sau: WHILE (condition A) Do B END WHILE Có bao nhiêu quyết định cần phải kiểm tra để đạt được bao phủ quyết định (decision coverage) là 100%?",
+    "image": null,
+    "options": [
+      "2",
+      "1",
+      "4",
+      "Không xác định"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 191,
+    "question": "Cho đoạn code sau, số lần kiểm tra nhỏ nhất cho statement coverage (bao phủ câu lệnh) và branch coverage (bao phủ nhánh) là bao nhiêu? {{IMAGE}}",
+    "image": "/imgs/image copy.png",
+    "options": [
+      "Statement Coverage = 1, Branch Coverage = 2",
+      "Statement Coverage = 2, Branch Coverage = 2",
+      "Statement Coverage = 1, Branch Coverage = 3",
+      "Statement Coverage = 2, Branch Coverage = 4"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 192,
+    "question": "Cho đoạn chương trình sau, biết rằng các điều kiện độc lập với nhau. Cần bao nhiêu trường hợp kiểm thử cho tất cả các nhánh (khả năng): if (condition1) statement1; else statement2; if (condition 2) statement 3;",
+    "image": null,
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 193,
+    "question": "Cho đồ thị luồng điều khiển như sau  {{IMAGE}} Với giá trị nào của n đường điều khiển: 1 -> 2(T) -> 3 -> 4 là không thể đạt được?",
+    "image": "/imgs/Screenshot 2026-06-17 171744.png",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 194,
+    "question": "Ví dụ về xem xét bao phủ trong đoạn mã nguồn sau đây là một ví dụ về: if (condition1 && (condition2 || function1())) statement1; else statement2; ",
+    "image": null,
+    "options": [
+      "Bao phủ các câu lệnh",
+      "Bao phủ các điều kiện",
+      "Bao phủ các mệnh đề",
+      "Bao phủ các đường"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 195,
+    "question": "Cần ít nhất bao nhiêu ca kiểm thử để đảm bảo 100% bao phủ nhánh? if (x>y) x=x+1; else y=y+1; while (x>y) {y=x*y; x=x+1;}",
+    "image": null,
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 196,
+    "question": "Nếu một đầu vào có dải giá trị từ -10 đến 10, thì các giá trị biên cần kiểm tra là gì trong trường hợp cẩn thận?",
+    "image": null,
+    "options": [
+      "-10 và 10.",
+      "-11, -10, 9, và 10.",
+      "-10, -9, 9, và 10.",
+      "-11, -10, -9, 9, 10, và 11."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 197,
+    "question": "Kiểm thử giá trị biên có thể được áp dụng cho loại dữ liệu nào sau đây?",
+    "image": null,
+    "options": [
+      "Chỉ dữ liệu số nguyên",
+      "Chỉ dữ liệu ký tự",
+      "Cả dữ liệu số nguyên và ký tự",
+      "Dữ liệu số thực"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 198,
+    "question": "Đối với kiểm thử giá trị biên, tại sao các giá trị ngay bên ngoài giới hạn (ví dụ: - -1 và 101 cho khoảng từ 0 đến 100) cũng được kiểm tra? ",
+    "image": null,
+    "options": [
+      "Để đảm bảo chương trình có thể xử lý các giá trị ngoài giới hạn một cách đúng đắn.",
+      "Để kiểm tra hiệu suất của chương trình.",
+      "Để đảm bảo giao diện người dùng hoạt động đúng.",
+      "Để tối ưu hóa mã nguồn."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 199,
+    "question": "Khi kiểm thử giá trị biên cho một trường hợp nhập liệu số nguyên có giới hạn từ 1 đến 10, giá trị nào dưới đây không cần thiết phải kiểm tra? ",
+    "image": null,
+    "options": [
+      "0",
+      "1",
+      "50",
+      "11"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 200,
+    "question": "Số trường hợp kiểm thử giá trị biên với hàm n biến trong trường hợp cực kì xấu (robust worst -case) gần bằng:",
+    "image": null,
+    "options": [
+      "7 n",
+      "7n",
+      "5n",
+      "5n"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 201,
+    "question": "Khi thực hiện kiểm thử lớp tương đương cho một dải giá trị từ 1 đến 100, phân chia các lớp tương đương hợp lệ nào dưới đây có thể được tạo ra? ",
+    "image": null,
+    "options": [
+      "[1 -20], (20 -50], (50 -100]",
+      "[1 -50], [50 -90]",
+      "[0 -50], [51 -70]",
+      "[1 -100], [101 -200]"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 202,
+    "question": "Trong kiểm thử lớp tương đương, giá trị đại diện của mỗi lớp được chọn như thế nào?",
+    "image": null,
+    "options": [
+      "Giá trị biên của lớp.",
+      "Giá trị trung bình của lớp.",
+      "Bất kỳ giá trị nào trong lớp.",
+      "Giá trị ngẫu nhiên ngoài lớp."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 203,
+    "question": "Khi kiểm thử lớp tương đương hợp lệ cho một trường hợp nhập liệu số nguyên từ 1 đến 20, giá trị nào dưới đây có thể không cần kiểm tra? ",
+    "image": null,
+    "options": [
+      "0",
+      "1",
+      "5",
+      "20"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 204,
+    "question": "Để thực hiện kiểm thử đường đi cơ bản (Basic Path Testing), bước đầu tiên thường là gì?",
+    "image": null,
+    "options": [
+      "Viết các trường hợp kiểm thử cho tất cả các giá trị biên.",
+      "Phân tích và tạo đồ thị luồng điều khiển của chương trình.",
+      "Xác định tất cả các lớp tương đương của dữ liệu.",
+      "Tối ưu hóa mã nguồn để giảm độ phức tạp."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 205,
+    "question": "Trong công thức tính độ phức tạp chu trình V(G) = E - N + 2P, ký hiệu N đại diện cho gì?",
+    "image": null,
+    "options": [
+      "Số lượng đỉnh (nút) trong đồ thị.",
+      "Số lượng cạnh trong đồ thị.",
+      "Số lượng đường dẫn trong đồ thị.",
+      "Số lượng chu trình trong đồ thị."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 206,
+    "question": "Trong công thức tính độ phức tạp chu trình V(G) = E - N + 2P, ký hiệu E đại diện cho gì?",
+    "image": null,
+    "options": [
+      "Số lượng đỉnh (nút) trong đồ thị.",
+      "Số lượng cạnh trong đồ thị.",
+      "Số lượng đường đi trong đồ thị.",
+      "Số lượng chu trình trong đồ thị."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 207,
+    "question": "Một bảng quyết định hoàn chỉnh và chính xác cần đảm bảo điều gì?",
+    "image": null,
+    "options": [
+      "A. Tất cả các giá trị biên được kiểm tra.",
+      "B. Tất cả các điều kiện và hành động tương ứng đều được liệt kê và kiểm tra.",
+      "C. Tất cả các lớp tương đương của dữ liệu được xác định.",
+      "D. Tất cả các yếu tố giao diện người dùng đều hoạt động đúng."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 208,
+    "question": "Điều gì xảy ra nếu một điều kiện trong bảng quyết định không được đáp ứng?",
+    "image": null,
+    "options": [
+      "Tất cả các hành động tương ứng sẽ được thực hiện.",
+      "Không có hành động nào sẽ được thực hiện.",
+      "Điều kiện đó sẽ được bỏ qua.",
+      "Điều kiện đó sẽ được kiểm tra lại."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 209,
+    "question": "Một bảng quyết định bao gồm các thành phần nào?",
+    "image": null,
+    "options": [
+      "Các điều kiện và hành động.",
+      "Các giá trị biên và lớp tương đương.",
+      "Các đường đi và chu trình.",
+      "Các nút và cạnh."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 210,
+    "question": "Trong kiểm thử luồng dữ liệu, thuật ngữ \"Define -Use\" có nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Một biến được định nghĩa và sử dụng trong cùng một dòng mã.",
+      "Một biến được xác định ở một điểm và được sử dụng ở một điểm khác.",
+      "Một biến được định nghĩa nhưng không bao giờ được sử dụng.",
+      "Một biến được sử dụng nhưng không bao giờ được định nghĩa."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 211,
+    "question": "Khi nào thì kiểm thử luồng dữ liệu được coi là hoàn chỉnh?",
+    "image": null,
+    "options": [
+      "Khi tất cả các giá trị biên được kiểm tra.",
+      "Khi tất cả các biến trong chương trình đều được khai báo, gán giá trị và sử dụng một cách chính xác.",
+      "Khi tất cả các lớp tương đương của dữ liệu được kiểm tra.",
+      "Khi tất cả các yếu tố giao diện người dùng đều hoạt động đúng."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 212,
+    "question": "Trong kiểm thử luồng dữ liệu, thuật ngữ \"DU Path\" đại diện cho gì?",
+    "image": null,
+    "options": [
+      "Đường đi từ điểm khai báo đến điểm gán giá trị.",
+      "Đường đi từ điểm gán giá trị đến điểm sử dụng.",
+      "Đường đi từ điểm sử dụng đến điểm khai báo.",
+      "Đường đi từ điểm gán giá trị đến điểm khai báo."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 213,
+    "question": "Kiểm thử luồng dữ liệu tập trung vào việc kiểm tra các khía cạnh nào của biến trong chương trình?",
+    "image": null,
+    "options": [
+      "Khai báo (Definition), gán giá trị (Assignment), và sử dụng (Usage).",
+      "Chỉ gán giá trị (Assignment).",
+      "Chỉ khai báo (Definition).",
+      "Chỉ sử dụng (Usage)."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 214,
+    "question": "Nếu một đầu vào có dải giá trị từ 1 đến 100, thì số lớp tương đương hợp lệ và không hợp lệ là gì? ",
+    "image": null,
+    "options": [
+      "A. 1 lớp hợp lệ và 1 lớp không hợp lệ.",
+      "B. 1 lớp hợp lệ và 2 lớp không hợp lệ.",
+      "C. 2 lớp hợp lệ và 2 lớp không hợp lệ.",
+      "D. 1 lớp hợp lệ và 3 lớp không hợp lệ."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 215,
+    "question": "Làm thế nào để xác định số lượng trường hợp kiểm thử cần thiết trong kiểm thử lớp tương đương?",
+    "image": null,
+    "options": [
+      "Bằng cách kiểm tra từng giá trị biên của mỗi lớp.",
+      "Bằng cách chọn một giá trị từ mỗi lớp tương đương hợp lệ và không hợp lệ.",
+      "Bằng cách kiểm tra tất cả các giá trị đầu vào có thể có.",
+      "Bằng cách chọn các giá trị trung bình từ mỗi lớp."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 216,
+    "question": "Một lớp tương đương không hợp lệ là gì?",
+    "image": null,
+    "options": [
+      "Một lớp chứa các giá trị đầu vào nằm trong phạm vi cho phép.",
+      "Một lớp chứa các giá trị đầu vào nằm ngoài phạm vi cho phép.",
+      "Một lớp chứa các giá trị đầu vào hợp lệ.",
+      "Một lớp chứa các giá trị đầu vào trung bình."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 217,
+    "question": "Hai nhánh của hộp quyết định được gán nhãn:",
+    "image": null,
+    "options": [
+      "True, False",
+      "T, F",
+      "Cả A và B đều đúng",
+      "Cả A và B đều sai"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 218,
+    "question": "{{IMAGE}}",
+    "image": "/imgs/image copy 2.png",
+    "options": [
+      "Một",
+      "Hai",
+      "Bốn",
+      "Không xác định"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 219,
+    "question": "Câu nào sau đây là sai khi so sánh giữa 2 loại data flow testing là static testing và dynamic testing:",
+    "image": null,
+    "options": [
+      "Static testing hiệu quả hơn dynamic testing",
+      "Dynamic testing có liên quan đến việc chạy một số trường hợp thử nghiệm nên thường mất nhiều thời gian hơn so với static testing.",
+      "Dynamic testing tìm thấy ít lỗi hơn so với static testing.",
+      "Dynamic testing có thể được thực hiện trước khi biên dịch trong khi static testing chỉ có thể diễn ra sau khi biên dịch và liên kết."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 220,
+    "question": "Các kiểu luồng dữ liệu bất thường (data flow anomaly ) là:",
+    "image": null,
+    "options": [
+      "(D: Defined, U: Undefined, R: Reference)",
+      "dd, dr, du",
+      "dd, ur, du",
+      "dr, ur, du"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 221,
+    "question": "Câu nào sau đây không phải là Simple path?",
+    "image": null,
+    "options": [
+      "2 – 3 – 4 – 5 – 6 – 7",
+      "3 – 4 – 5 – 7 – 6 – 3 ",
+      "3 – 5 – 6 – 4 – 3 – 7",
+      "2 – 3 – 6 – 7 – 5 – 4"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 222,
+    "question": "Trong kiểm thử giá trị biên nguyên tắc kiểm thử các dữ liệu vào không gồm loại nào dưới đây?",
+    "image": null,
+    "options": [
+      "A. Giá trị nhỏ nhất",
+      "B. Giá trị lớn nhất",
+      "C. Giá trị bình thường",
+      "D. Dữ liệu vào bao gồm cả 3 loại trên"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 223,
+    "question": "Một tài liệu đặc tả chức năng cung cấp những gì?",
+    "image": null,
+    "options": [
+      "Mô tả chi tiết các yêu cầu, các rủi ro có thể có.",
+      "Các giao diện kết nối với các module khác của phần mềm, luồng dữ liệu.",
+      "Dự toán xử lý lỗi, bộ nhớ sử dụng, hiệu năng và một số kĩ thuật giới hạn.",
+      "Tất cả các đáp án đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 224,
+    "question": "một phần của chương trình: Tài liệu nào tóm tắt các hoạt động kiểm thử kết hợp với một hoặc nhiều đặc tả thiết kế kiểm thử? {{IMAGE}}",
+    "image": "/imgs/image copy 3.png",
+    "options": [
+      "Báo cáo sự cố kiểm thử",
+      "Báo cáo tóm tắt kiểm thử",
+      "Kiểm thử đăng nhập",
+      "Kịch bản kiểm thử"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 225,
+    "question": "Đo lường chất lượng từ góc nhìn user -view dễ dàng bằng cách nào?",
+    "image": null,
+    "options": [
+      "Hỏi người sử dụng xem có thấy hài lòng về các chức năng hay không.",
+      "Tính tỉ lệ passed test case trong tổng số các test case được thiết kế cho chức năng đó.",
+      "Bằng tổng số các test cases.",
+      "Cả 3 cách trên."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 226,
+    "question": "Trong một chiến lược kiểm thử đa chu kì, ca kiểm thử được ưu tiên vì lí do nào sau đây:",
+    "image": null,
+    "options": [
+      "Chất lượng của hệ thống ban đầu để thử nghiệm không cao",
+      "Chất lượng của hệ thống được cải thiện từ chu kì này tới chu kì khác",
+      "1 loạt các lỗi được phát hiện khi kiểm tra đến",
+      "Tất cả các phương án trên"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 227,
+    "question": "Bộ nào dưới đây là bộ số liệu có thể được sử dụng để giám sát việc thực hiện kiểm thử?",
+    "image": null,
+    "options": [
+      "Số lượng các khuyết tật bị phát hiện, kiểm tra chi phí.",
+      "Số lượng các khuyết tật còn lại trong đối tượng kiểm thử.",
+      "Tỷ lệ phần trăm hoàn thành nhiệm vụ trong việc chuẩn bị môi trường kiểm tra và các ca kiểm thử.",
+      "Số lượng ca kiểm thử chạy/ không chạy, các ca kiểm thử thông qua/ không thông qua."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 228,
+    "question": "Nhiệm vụ nào không phải nhiệm vụ chính của Exit Criteria?",
+    "image": null,
+    "options": [
+      "Marketing, phần mềm, phần cứng, tiêu chuẩn kỹ và thử nghiệm hệ thống.",
+      "Marketing, đầu ra, đầu vào, tiêu chuẩn kỹ thuật và thử nghiệm hệ thống.",
+      "Đầu vào, đầu ra, ca kiểm thử, tiêu chuẩn kỹ thuật và thử nghiệm hệ thống.",
+      "Đâù vào, đầu ra, tiêu chuẩn kỹ thuật và thử nghiệm hệ thống"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 229,
+    "question": "Bộ số liệu có thể được sử dụng để theo dõi việc thực hiện kiểm tra ?",
+    "image": null,
+    "options": [
+      "Số lượng các sai sót phát hiện, chi phí kiểm tra",
+      "Số lượng các sai sót còn lại trong đối tượng kiểm tra",
+      "Tỷ lệ phần trăm các nhiệm vụ hoàn thành trong việc chuẩn bị của môi trường kiểm thử; các ca kiểm thử",
+      "Số lượng các ca kiểm thử chạy / không chạy; các ca kiểm thử thông qua / thất bại"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 230,
+    "question": "Đâu không phải là nguyên tắc quan trọng để phân tích nguyên nhân gây sai sót:",
+    "image": null,
+    "options": [
+      "Tập trung vào các lỗi hệ thống",
+      "Giảm số lượng các sai sót để nâng cao chất lượng",
+      "Sắp xếp, phân loại các lỗi để loại bỏ",
+      "Áp dụng chuyên môn bộ phận nơi các sai sót xảy ra"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 231,
+    "question": "Nhận xét đúng về khuyết tật có độ ưu tiên ở mức Critical:",
+    "image": null,
+    "options": [
+      "Khuyết tật ở mức độ này phải được giải quyết càng sớm càng tốt, và quá trình kiểm thử không nên tiếp tục khi khuyết tật ở mức này chưa được sửa",
+      "Khuyết tật ở mức độ này sẽ không ảnh hưởng đến quá trình kiểm thử",
+      "Khuyết tật ở mức độ này có thể giải quyết bất kì lúc nào",
+      "Khuyết tật có mức độ ưu tiên cao và ảnh hưởng dến một tập nhỏ các chức năng của hệ thống"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 232,
+    "question": "Nhân xét đúng về lỗi có độ ưu tiên ở mức cao (high)",
+    "image": null,
+    "options": [
+      "Lỗi ở mức độ này sẽ không ảnh hưởng đến tiến độ kiểm thử.",
+      "Lỗi ở mức độ này nên được giải quyết bất kỳ lúc nào có thể",
+      "Lỗi ở mức độ này ở mức ưu tiên cao, quá trình kiểm thử phải dừng lại khi lỗi này chưa giải quyết được",
+      "Lỗi ở mức độ này ở mức ưu tiên cao, một tập hợp chức năng con của hệ thống không thể kiểm thử nếu lỗi này chưa được giải quyết"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 233,
+    "question": "Nhận xét đúng về độ quan trọng của lỗi ở mức thấp (low)",
+    "image": null,
+    "options": [
+      "Nếu nhiều chức năng quan trọng của hệ thống bị suy yếu do lỗi này",
+      "Nếu một số chức cơ bản của hệ thông bị suy yếu",
+      "Nếu không có chức năng quan trọng nào của hệ thống bị suy yếu",
+      "Nếu vấn đề liên quan đến tính năng giao diện của hệ thống"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 234,
+    "question": "Nhận xét đúng về độ ưu tiên và độ nghiêm trọng quá trình kiểm thử",
+    "image": null,
+    "options": [
+      "Mức độ nghiêm trọng của một khuyết tật vẫn giữ nguyên trong vòng đời của nó, còn mức độ ưu tiên thì có thể thay đổi",
+      "Mức độ nghiêm trọng của một khuyết tật và mức độ ưu tiên không thay đổi trong suốt vòng đời",
+      "Mức độ ưu tiên không thay đổi còn mức độ nghiêm trọng thay đổi trong vòng đời của nó",
+      "Tất cả các đáp án đều sai"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 235,
+    "question": "Để đo được tính hiệu quả của việc kiểm thử, một công thức được sử dụng phổ biến trong công nghiệp là tính giá trị DRE (defect removal efficiency). Giá trị DRE được tính bằng công thức:",
+    "image": null,
+    "options": [
+      "Số lỗi tìm được trong kiểm thử",
+      "Số lỗi tìm được + số lỗi không tìm được trong kiểm thử",
+      "(Số lỗi tìm được)/(số lỗi tìm được + số lỗi không tìm được)",
+      "Cả 3 đều sai"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 236,
+    "question": "Thế nào là kiểm thử chấp nhận nghiệp vụ (BAT)",
+    "image": null,
+    "options": [
+      "Thực hiện dưới sự phát triển tổ chức của nhà cung cấp, không quan tâm tới kết quả của người sử dụng",
+      "Thực hiện dưới sự phát triển tổ chức của nhà cung cấp, nhưng vẫn quan tâm tới kết quả của người sử dụng",
+      "Thực hiện bởi người sử dụng",
+      "Thực hiện bởi người sử dụng, đảm bảo hệ thống thỏa mãn các kịch bản theo yêu cầu của người dùng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 237,
+    "question": "Kiểm thử chức năng được thực hiện ở đâu?",
+    "image": null,
+    "options": [
+      "Ở hệ thống và chỉ ở mức kiểm thử chấp nhận.",
+      "Ở tất cả các mức kiểm thử.",
+      "Ở tất cả các mức trên mức kiểm thử tích hợp.",
+      "Chỉ ở mức kiểm thử chấp nhận."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 238,
+    "question": "Các ca kiểm thử chấp nhận dựa trên:",
+    "image": null,
+    "options": [
+      "Các yêu cầu.",
+      "Thiết kế.",
+      "Mã nguồn.",
+      "Bảng quyết định."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 239,
+    "question": "Chúng ta sử dụng đầu ra của phân tích yêu cầu và đặc tả yêu cầu như thể đầu vào để viết ra các:",
+    "image": null,
+    "options": [
+      "Ca kiểm thử chấp nhận người dùng.",
+      "Ca kiểm thử mức tích hợp.",
+      "Ca kiểm thử mức đơn vị.",
+      "Đặc tả chương trình."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 240,
+    "question": "Điều kiện kiểm thử xuất phát từ:",
+    "image": null,
+    "options": [
+      "Đặc tả",
+      "Testcase",
+      "Dữ liệu test",
+      "Thiết kế test"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 241,
+    "question": "Trong một hệ thống được thiết kế để tính thuế: một nhân viên có lương $4000 thì miến thuế. $1500 tiếp theo chịu thuế 10%, $2800 tiếp theo chịu 22%. Bất kì mức lương nào cao hơn nữa thì đều chịu 40% thuế. Lớp đầu vào nào sau đây cùng nằm trong một nhóm test tương đương",
+    "image": null,
+    "options": [
+      "$4800, $14000, $28000",
+      "$5200, $5500, $28000",
+      "$28001, $32000, $35000",
+      "$5800, $28000, $32000"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 242,
+    "question": "Loại nào sau đây không phải là dữ liệu bất thường:",
+    "image": null,
+    "options": [
+      "Định nghĩa sau đó định nghĩa lại",
+      "Không định nghĩa nhưng tham chiếu",
+      "Định nghĩa sau đó tham chiếu",
+      "Định nghĩa sau đó hủy bỏ định nghĩa"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 243,
+    "question": "Trong mối quan hệ giữa tiêu chuẩn kiểm thử luồng dữ liệu khả thi thì tiêu chuẩn nào sau đây là đầy đủ nhất:",
+    "image": null,
+    "options": [
+      "All – du -paths",
+      "All – branches",
+      "All – paths",
+      "All – uses"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 244,
+    "question": "Kiểm thử luồng dữ liệu là một kĩ thuật kiểm thử cấu trúc điều khiển ở đó tiêu chí được sử dụng để thiết kế những ca kiểm thử là:",
+    "image": null,
+    "options": [
+      "Dựa vào kiểm thử đường cơ bản.",
+      "Thực hiện các điều kiện logic trong một module chương trình.",
+      "Chọn những đường kiểm thử dựa vào vị trí và việc sử dụng các biến.",
+      "Tập trung vào kiểm tra tính hợp lệ của vòng lặp."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 245,
+    "question": "(Lớp tương đương - Equivalence class): Một trường textbox trong một from nhập liệu có khoảng giá trị chấp nhận trong khoảng 18 – 25. Hãy chỉ gia lớp giá trị không hợp lệ.",
+    "image": null,
+    "options": [
+      "A. 17",
+      "B. 19",
+      "C. 24",
+      "D. 21"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 246,
+    "question": "Một hệ thống quản lý lỗi có trách nhiệm theo dõi tình trạng của tất cả các lỗi đã biết và thực thi các quy tắc để kiểm để thay đổi các trạng thái. Nếu nhiệm vụ của bạn là kiểm thử theo dõi trạng thái, phương pháp nào là tốt nhất?",
+    "image": null,
+    "options": [
+      "Logic -based testing",
+      "Use -case -based testing",
+      "State transition testing",
+      "Systematic testing according to the V -model"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 247,
+    "question": "Nếu một chương trình đã được kiểm thử và 100% condition coverage được hoàn thành. Thì tiêu chuẩn nào sau đây đảm bảo đạt được?",
+    "image": null,
+    "options": [
+      "100% branch coverage",
+      "100% condition coverage và 100% statement coverage",
+      "Các lớp tương đương và giá trị biên được bao phủ.",
+      "không có tiêu chuẩn nào hoàn thành 100%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 248,
+    "question": "Cho đoạn chương trình: WHILE (condition A) Do B END WHILE Có bao nhiêu test case nên được có để hoàn thành 100% bao phủ quyết định (decision coverage)?",
+    "image": null,
+    "options": [
+      "2",
+      "không rõ ràng",
+      "1",
+      "4"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 249,
+    "question": "Trong kiểm thử đơn vị thì đối tượng dùng để kiểm thử là một Module. Module được hiểu là gì?",
+    "image": null,
+    "options": [
+      "M ột l ớp.",
+      "Phương th ức.",
+      "M ột thành ph ần(Component)",
+      "Tùy theo cách hi ểu."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 250,
+    "question": "Kiểm thử được chia làm nhiều cấp độ, cấp độ nào là đơn giản nhất?",
+    "image": null,
+    "options": [
+      "Ki ểm th ử đơn v ị .",
+      "Ki ểm th ử tích h ợp.",
+      "Ki ểm th ử h ệ th ống.",
+      "Ki ểm th ử ch ấp nh ận."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 251,
+    "question": "Từ góc nhìn giá trị của phần mềm (Value -based view), thì một phần mềm như thế nào được đánh giá là chất lượng?",
+    "image": null,
+    "options": [
+      "Ph ần m ềm d ễ b ảo trì.",
+      "Ph ần m ềm đem l ại l ợi nhu ận cao cho t ổ ch ức.",
+      "Ph ần m ềm có giao di ện đ ẹp.",
+      "M ột đáp án khác."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 252,
+    "question": "Định nghĩa kiểm chứng (verification) và thẩm định (validation) nào sau đây là đúng?",
+    "image": null,
+    "options": [
+      "Cả hai đều có ý nghĩa giống nhau.",
+      "Kiểm chứng có thể hiểu là việc xây dựng phần mềm có đúng đặc tả, đúng thiết kế hay không. Còn thẩm định có nghĩa là việc xây dựng phần mềm có đáp ứng được nhu cầu của người dùng không.",
+      "Thẩm định có thể hiểu là việc xây dựng phần mềm có đúng đặc tả, đúng thiết kế. Còn kiểm chứng có nghĩa là việc xây dựng phần mềm có đáp ứng được nhu cầu của người dùng không.",
+      "Kiểm chứng là dùng công cụ kiểm tra tự động. Còn thẩm định là thực hiện thủ công."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 253,
+    "question": "Thứ tự thực hiện đúng của kiểm chứng (verification) và thẩm định (Validation) là:",
+    "image": null,
+    "options": [
+      "Không cần thứ tự,",
+      "công việc trên có thể làm đan xen lẫn nhau. 2 Kiểm chứng, rồi đến thẩm định.",
+      "Thẩm định rồi đến kiểm chứng.",
+      "Một đáp án khác."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 254,
+    "question": "Trong quá trình kiểm thử, mục tiêu quan trọng nhất là",
+    "image": null,
+    "options": [
+      "Tìm ra nhiều lỗi nhất có thể.",
+      "Kiểm tra được các khu vực có nguy cơ xảy ra lỗi cao.",
+      "Đạt được độ bao phủ kiểm thử tốt.",
+      "Để đánh giá phần mềm đã sẵn sàng cho phát hành."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 255,
+    "question": "Chọn một lý do không hợp lý khi nói việc kiểm thử đầy đủ là không khả thi:",
+    "image": null,
+    "options": [
+      "Miền đầu vào là quá lớn để kiểm tra.",
+      "Giới hạn về nguồn lực tài chính.",
+      "Không thể kiểm tra hết các đường khả thi trong chương trình phần mềm.",
+      "Các vấn đề giao diện người dùng là quá phức tạp để kiểm tra hoàn toàn."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 256,
+    "question": "Kiểm thử giao diện lập trình ứng dụng - API testing là phương pháp nằm trong chiến lược kiểm thử nào.",
+    "image": null,
+    "options": [
+      "Kiểm thử hộp đen",
+      "Kiểm thử hộp trắng",
+      "Kiểm thử hộp xám",
+      "Kiểm thử hộp xám và hộp đen"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 257,
+    "question": "Nêu ra các loại kiểm thử trong intergration test.",
+    "image": null,
+    "options": [
+      "Kiểm thử cấu trúc",
+      "Kiểm thử chức năng",
+      "Kiểm thử hiệu năng, kiểm thử cấu trúc",
+      "Kiểm thử cấu trúc, kiểm thử chức năng, kiểm thử hiệu năng, kiểm thử khả năng chịu tải."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 258,
+    "question": "Trong đồ thị chương trình, một đường đi từ điểm nguồn đến điểm đích đại diện cho điều gì?",
+    "image": null,
+    "options": [
+      "A. Một lỗi trong chương trình.",
+      "B. Một luồng điều khiển có thể xảy ra.",
+      "C. Một chức năng chính của chương trình.",
+      "D. Một luồng dữ liệu."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 259,
+    "question": "Trong kiểm thử đường đi cơ bản (Basic Path Testing), một đường đi độc lập là gì?",
+    "image": null,
+    "options": [
+      "Một đường đi bao gồm tất cả các giá trị biên.",
+      "Một đường đi duy nhất từ điểm bắt đầu đến điểm kết thúc mà không lặp lại bất kỳ cạnh nào.",
+      "Một đường đi được thực hiện nhiều lần trong quá trình kiểm thử.",
+      "Một đường đi chứa ít nhất một cạnh hoặc đỉnh mới chưa được đi qua trong bất kỳ đường đi nào trước đó."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 260,
+    "question": "Một chương trình có độ phức tạp chu trình bằng",
+    "image": null,
+    "options": [
+      "có nghĩa là gì? 1 Chương trình có một chu trình duy nhất.",
+      "Chương trình có cấu trúc tuyến tính mà không có bất kỳ đường đi phân nhánh nào.",
+      "Chương trình có một lỗi logic.",
+      "Chương trình có một điểm vào và một điểm ra duy nhất."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 261,
+    "question": "Công thức tính độ phức tạp chu trình (Cyclomatic Complexity) là gì?",
+    "image": null,
+    "options": [
+      "V(G) = E - N + 2P",
+      "V(G) = E + N - 2P",
+      "V(G) = E - N - 2P",
+      "V(G) = E + N + 2P"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 262,
+    "question": "Kiểm thử luồng dữ liệu giúp phát hiện loại lỗi nào sau đây?",
+    "image": null,
+    "options": [
+      "A. Lỗi do sử dụng biến chưa được khởi tạo.",
+      "B. Lỗi do khai báo biến không cần thiết.",
+      "C. Lỗi do sử dụng biến ngoài phạm vi.",
+      "D. Cả A và C."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 263,
+    "question": "Tại sao kiểm thử luồng dữ liệu lại quan trọng đối với chất lượng phần mềm?",
+    "image": null,
+    "options": [
+      "Nó giúp tối ưu hóa mã nguồn để giảm độ phức tạp.",
+      "Nó đảm bảo rằng tất cả các biến được xử lý một cách chính xác, từ đó giảm thiểu lỗi logic và thời gian chạy.",
+      "Nó giúp tăng tốc độ chạy của chương trình.",
+      "Nó đảm bảo rằng tất cả các chức năng của giao diện người dùng đều hoạt động đúng."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 264,
+    "question": "Để phát hiện lỗi sử dụng biến chưa được khởi tạo, kiểm thử luồng dữ liệu thường kiểm tra điều gì?",
+    "image": null,
+    "options": [
+      "Các giá trị biên của biến.",
+      "Các đường đi từ điểm khai báo đến điểm sử dụng biến.",
+      "Các đường đi từ điểm gán giá trị đến điểm sử dụng biến.",
+      "Các điều kiện trong bảng quyết định."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 265,
+    "question": "Một biến chưa được khởi tạo mà đã được sử dụng có thể dẫn đến lỗi nào? {{IMAGE}}",
+    "image": "/imgs/image copy 4.png",
+    "options": [
+      "Lỗi biên dịch.",
+      "Lỗi logic.",
+      "Lỗi thời gian chạy.",
+      "Lỗi giao diện người dùng 123 Điều nào sau đây đúng? 1 1 test cho bao phủ câu lệnh; 3 test cho bao phủ rẽ nhánh 2 1 test cho bao phủ câu lệnh; 2 test cho bao phủ rẽ nhánh 3 1 test cho bao phủ câu lệnh; 1 test cho bao phủ rẽ nhánh 4 2 test cho bao phủ câu lệnh; 3 test cho bao phủ rẽ nhánh"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 266,
+    "question": "Có bao nhiêu đường đi trong CFG sau: {{IMAGE}}",
+    "image": "/imgs/image copy 5.png",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 267,
+    "question": "Chi phí của việc sửa lỗi:",
+    "image": null,
+    "options": [
+      "Không quan trọng.",
+      "Tăng khi chúng ta đưa sản phẩm vào sử dụng thực tế.",
+      "Giảm khi chúng ta không áp dụng nó vào trong thực tế.",
+      "Cao hơn nếu tìm thấy trong các yêu cầu cao hơn so với thiết kế chức năng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 268,
+    "question": "Nếu thời gian thử nghiệm có giới hạn, chúng ta nên ...",
+    "image": null,
+    "options": [
+      "Chỉ kiểm tra các khu vực có nguy cơ cao",
+      "Chỉ kiểm tra các khu vực đơn giản",
+      "Chỉ kiểm tra các khu vực có nguy cơ thấp",
+      "Chỉ kiểm tra các khu vực phức tạp"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 269,
+    "question": "Kĩ thuật nào là kĩ thuật để biểu diễn các chức năng và luồng dữ liệu bằng các kí hiệu chỉ ra luồng dữ liệu, xử lý (các chức năng), kho dữ liệu và nguồn ngoài (nguồn dữ liệu được sinh ra và gửi đi)? (kĩ thuật này là một trong các phương pháp phân tích có cấu trúc)",
+    "image": null,
+    "options": [
+      "DFD",
+      "ERD",
+      "Lược đồ NS",
+      "Biểu đồ di chuyển trạng thái"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 270,
+    "question": "Đâu là mô tả chính xác về dữ liệu kiểm thử để duyệt một chương trình?",
+    "image": null,
+    "options": [
+      "Các trường hợp kiểm thử được chuẩn bị trước, và dữ liệu kiểm thử có thể đáp ứng yêu cầu được xác định trong trường hợp kiểm thử được chuẩn bị",
+      "Chỉ có dữ liệu kiểm thử mà đã được xử lý đúng mới được chuẩn bị như các tiến trình kiểm thử",
+      "Bởi vì dữ liệu được sử dụng để kiểm thử, cần chuẩn bị khoảng 20% khối lượng dữ liệu cần xử lý trong quá trình vận hành thực tế",
+      "Không cần cung cấp dữ liệu kiểm thử bị loại bỏ vì lỗi trong giai đoạn đưa vào"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 271,
+    "question": "Cho hàm sau Hàm trên có bao nhiêu luồng dữ liệu bất thường? {{IMAGE}}",
+    "image": "/imgs/image copy 6.png",
+    "options": [
+      "1",
+      "2 (n được khai báo nhưng ko đc dùng, i chưa khai báo nhưng đc dùng)",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 272,
+    "question": "Phát biểu nào dưới đây là đúng về kỹ thuật kiểm thử hộp đen và kiểm thử hộp trắng",
+    "image": null,
+    "options": [
+      "Phân hoạch tương đương, Bảng quyết định và Luồng điều khiển nằm trong kỹ thuật kiểm thử hộp trắng",
+      "Phân hoạch tương đương, Phân tích giá trị biên, Luồng dữ liệu nằm trong kỹ thuật kiểm thử hộp đen",
+      "Phân hoạch tương đương, bảng quyết định, kiểm thử ca sử dụng nằm trong kỹ thuật kiểm thử hộp đen",
+      "Phân hoạch tương đương, chuyển trạng thái, kiểm thử ca sử dụng và bảng quyết định nằm trong kỹ thuật kiểm thử hộp trắng"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 273,
+    "question": "Sắp xếp theo mức độ tăng dần các kỹ thuật phát hiện lỗi về số lượng lỗi và chi phí?",
+    "image": null,
+    "options": [
+      "Random testing, Control-flow-testing, Data-flow-testing",
+      "Control-flow-testing, Data-flow-testing, Random testing",
+      "Data-flow-testing, Control-flow-testing, Random testing",
+      "Data-flow-testing, Random testing, Control-flow-testing"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 274,
+    "question": "Chọn all-defs path với biến tv trong các path sau?",
+    "image": null,
+    "options": [
+      "1-2-3-4-5-6-3-4-5",
+      "1-2-3-4-5-6-3-7-9-10",
+      "1-2-3-7-9-10",
+      "1-2-3-4-6-3-7-9-10"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 275,
+    "question": "Luồng dữ liệu không bình thường (Data flow anomaly) trong đoạn code sau đây thuộc loại nào: {{IMAGE}}",
+    "image": "/imgs/image copy 7.png",
+    "options": [
+      "ur",
+      "Không tồn tại luồng dữ liệu không bình thường",
+      "dd",
+      "du"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 276,
+    "question": "Cho hình vẽ sau, hãy chọn chỉ số của node mà ở node đó có Global c-use của biến tv? {{IMAGE}}",
+    "image": "/imgs/image copy 8.png",
+    "options": [
+      "4",
+      "9",
+      "6",
+      "8"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 277,
+    "question": "Đặc trưng nào cho thấy cái giá của lỗi trong quy trình sản xuất phần mềm?",
+    "image": null,
+    "options": [
+      "Chúng là rẻ nhất khi tìm thấy trong giai đoạn phát triển, nhưng đắt nhất trong giai đoạn kiểm thử cuối cùng.",
+      "Chúng dễ dàng tìm thấy trong quá trình kiểm thử hệ thống nhưng để sửa những lỗi đó thì rất đắt",
+      "Để tìm được những lỗi trong giai đoạn phát triển thì rất rẻ nhưng để sửa những lỗi đó là rất đắt",
+      "Mặc dù rất đắt để tìm ra lỗi trong giai đoạn phát triển nhưng để sửa những lỗi đó lại rất rẻ"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 278,
+    "question": "Có bao nhiêu phần trăm khiếm khuyết liên quan đến xác định yêu cầu của phần mềm? {{IMAGE}}",
+    "image": "/imgs/image copy 9.png",
+    "options": [
+      "23.9%",
+      "24.3%",
+      "4.3%",
+      "5.2%"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 279,
+    "question": "Cho hình trên, xét biến tv trong đường đi",
+    "image": null,
+    "options": [
+      "–",
+      "–",
+      "– 7 – 8 – 10 thỏa mãn tiêu chí nào? A. All-c-uses B. All-p-uses C. Cả A và B đều đúng D. Cả A và B đều sai. 1 A 2 B 3 C",
+      "D"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 280,
+    "question": "Nêu một tập các giá trị hợp lệ của các lớp tương đương cho bài toán sau: thanh toán bằng thẻ tín dụng có thể được với Visa, Master, Amex?",
+    "image": null,
+    "options": [
+      "Visa, Master, Amex;",
+      "Visa, Master, Amex, Diners, Keycards, và một vài lựa chọn khác",
+      "Visa, Master, Amex, một vài thẻ khác, không có thẻ nào",
+      "Không thẻ, một số thẻ, một trong các thẻ Visa, Master, Amex"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 281,
+    "question": "Trong mô hình lỗi quá trình nào không đúng Với các trạng thái N: New, S: Shelved, A: Assigned, W: Watt",
+    "image": null,
+    "options": [
+      "N -> P",
+      "N -> S",
+      "N -> A",
+      "N -> W"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 282,
+    "question": "Trong mô hình lỗi quá trình nào đúng",
+    "image": null,
+    "options": [
+      "W -> O",
+      "R -> H",
+      "C -> D",
+      "D -> A"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 283,
+    "question": "Độ ưu tiên (priority) của sai sót được thể hiện ở mấy cấp độ:",
+    "image": null,
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 284,
+    "question": "Ghép các cặp giai đoạn của vòng đời phát triển và vòng đời kiểm thử phần mềm sau đây với nhau: i: Thiết kế mức cao; a: Kiểm thử đơn vị ii: Viết mã nguồn; b: Kiểm thử chấp nhận iii: Thiết kế mức thấp; c: Kiểm thử hệ thống iv. Các yêu cầu công việc; d: Kiểm thử tích hợp",
+    "image": null,
+    "options": [
+      "i-d, ii-a, iii-c, iv-b.",
+      "i-c, ii-d, iii-a, iv-b.",
+      "i-b, ii-a, iii-d, iv-c.",
+      "i-c, ii-a, iii-d, iv-b."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 285,
+    "question": "Trong biểu đồ chuyển trạng thái dưới đây, trạng thái chuyển nào không đúng {{IMAGE}}",
+    "image": "/imgs/image copy 10.png",
+    "options": [
+      "ON to OFF",
+      "OFF to ON",
+      "ON to FAULT",
+      "FAULT to ON"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 286,
+    "question": "Định nghĩa nào sau đây là đúng cho c-use toàn cục (Global cuse):",
+    "image": null,
+    "options": [
+      "Một c-use của một biến x trong nút i được gọi là c-use toàn cục nếu x được định nghĩa ở một nút đứng trước nút i.",
+      "Một c-use của một biến x trong nút i được gọi là c-use toàn cục nếu x được định nghĩa ở một nút đứng sau nút i.",
+      "Một c-use của một biến x trong nút i được gọi là c-use toàn cục nếu x được định nghĩa ở nút i.",
+      "Một c-use của một biến x trong nút i được gọi là c-use toàn cục nếu tại đó x chưa được định nghĩa."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 287,
+    "question": "Cho đồ thị luồng dữ liệu: Xét biến tv trong đường đi {{IMAGE}} 1 – 2 – 3 – 7 – 8 – 10 thỏa mãn tiêu chí nào: ",
+    "image": "/imgs/image copy 11.png",
+    "options": [
+      "All-c-uses. ",
+      "All-p-uses.",
+      "Cả a và b đều đúng. ",
+      "Cả a và b đều sai."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 288,
+    "question": "Cho đồ thị luồng dữ liệu: Xét biến ti trong đường đi {{IMAGE}} 1 – 2 – 3 – 4 – 6 – 3 – 7 – 8 – 10 thỏa mãn tiêu chí nào: ",
+    "image": "/imgs/image copy 12.png",
+    "options": [
+      "All-c-uses. ",
+      "All-p-uses. ",
+      "Cả a và b đều đúng.",
+      "Cả a và b đều sai."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 289,
+    "question": "Cho đồ thị luồng dữ liệu: Xét biến tv trong đường đi {{IMAGE}} 1 – 2 – 3 – 7 – 9 – 10 thỏa mãn tiêu chí nào: ",
+    "image": "/imgs/image copy 13.png",
+    "options": [
+      "All-c-uses. ",
+      "All-p-uses. ",
+      "All-uses.",
+      "Cả 3 ý trên đều sai."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 290,
+    "question": "Một hệ thống tính thuế thu nhập cá nhân: Một nhân viên có lương dưới 4.000$ được miễn thuế. 1500$ tiếp theo bị đánh thuế ở mức 10%. 28000$ tiếp theo sau đó bị đánh thuế ở mức 22%. Mức thu nhập lớn hơn bị đánh thuế ở mức 40%. Nhóm giá trị test nào dưới đây thuộc ba lớp tương đương khác nhau:",
+    "image": null,
+    "options": [
+      "4000$; 5000$; 5500$",
+      "32001$; 34000$; 36500$",
+      "28000$; 28001$; 32001$",
+      "4000$; 4200$; 5600$"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 291,
+    "question": "Nêu một tập các giá trị hợp lệ của các lớp tương đương cho vấn đề sau: thanh toán bằng thẻ tín dụng có thể được với Visa, Master, Amex:",
+    "image": null,
+    "options": [
+      "Visa, Master, Amex;",
+      "Visa, Master, Amex, Diners, Keycards, và một vài lựa chọn khác",
+      "Visa, Master, Amex, một vài thẻ khác, không có thẻ nào",
+      "không thẻ, một số thẻ,một trong các thẻ Visa, master, amex."
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 292,
+    "question": "Những câu nào sau đây miêu tả đặc điểm chi phí của lỗi",
+    "image": null,
+    "options": [
+      "Tốn ít chi phí nhất nếu tìm thấy trong các giai đoạn phát triển ban đầu và mất nhiều chi phí để sửa chữa trong giai đoạn thử nghiệm sau cùng.",
+      "Dễ tìm thấy nhất trong quá trình thử nghiệm hệ thống nhưng mất nhiều chi phí để sửa chữa sau đó.",
+      "Tốn ít chi phí nhất nếu tìm thấy trong các giai đoạn phát triển ban đầu nhưng mất nhiều chi phí để sửa chữa sau đó.",
+      "Tốn nhiều chi phí nếu tìm thấy trong các giai đoạn phát triển ban đầu nhưng lại rẻ nhất để sửa chữa sau đó."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 293,
+    "question": "Các bước trong quá trình kiểm thử: I Phân tích và thiết kế, II Kiểm thử các hoạt động, III Đánh giá tiêu chí và báo cáo, IV Kế hoạch và kiểm soát, V Cài đặt và thực hiện. Trình tự thực hiện là thế nào?",
+    "image": null,
+    "options": [
+      "I, II, III, IV, V.",
+      "IV, I, V, III, II.",
+      "IV, I, V, II, III.",
+      "I, IV, V, III, II."
+    ],
+    "correctAnswer": 1
+  }
+]
